@@ -26071,7 +26071,399 @@
       "transliteration": "DÍ no a la preSIÓN, con CALma.",
       "category": "Courage",
       "generated_at": "2026-11-28T00:06:50.556306"
+    },
+    {
+      "english": "I forgive you, truly, from my heart.",
+      "spanish": "Te perdono de verdad, desde el corazón.",
+      "transliteration": "Te peRDo-no de VER-dad, des-de el CO-ra-zón.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I’m sorry, I know it hurt you.",
+      "spanish": "Perdón, sé que te dolió.",
+      "transliteration": "per-DÓN, sé que te DO-lió.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I’m taking a breath, and letting go.",
+      "spanish": "Tomo aire, y suelto esto.",
+      "transliteration": "TO-mo ai-re, y sueLTo es-to.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Let’s pause, then talk with kindness.",
+      "spanish": "Hagamos una pausa, y hablemos con amabilidad.",
+      "transliteration": "a-ga-MOS u-na PAu-sa, y haBLe-mos con a-ma-bi-lI-dad.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I don’t want to hold this anymore.",
+      "spanish": "No quiero seguir aferrado a esto.",
+      "transliteration": "No quie-ro se-guir a-ferrADO a es-to.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I hear you, and I’ll repair it.",
+      "spanish": "Te escucho, y lo voy a reparar.",
+      "transliteration": "te es-CU-cho, y lo voy a re-pa-RAR.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "You can move on, I won’t fight.",
+      "spanish": "Puedes seguir, yo no voy a pelear.",
+      "transliteration": "pue-des se-guir, yo no voy a pe-lear.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Friends like you make hard days lighter",
+      "spanish": "Las amistades como la tuya hacen más ligeros los días difíciles",
+      "transliteration": "las AMIsTades KOmo la TUya haCEN más LIGeros los DÍas DIfÍciles",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Thanks for staying in my corner",
+      "spanish": "Gracias por quedarte a mi lado, en cada momento",
+      "transliteration": "GRAcias por queDARte a mi laDO, en caDA MOmento",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "We celebrate small wins together, always",
+      "spanish": "Celebramos juntos las pequeñas victorias, siempre",
+      "transliteration": "ceLEbraMOS JUnTOS las peQUEñas vicTORias, SIEMpre",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "You trust me, and I trust you",
+      "spanish": "Tú confías en mí, y yo confío en ti",
+      "transliteration": "tú conFÍas en MÍ, y YO conFÍo en ti",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Your jokes make my week better",
+      "spanish": "Tus chistes me mejoran la semana",
+      "transliteration": "tus CHIStes me MEjoRan la seMAna",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "When life gets noisy, we slow down",
+      "spanish": "Cuando la vida se pone ruidosa, nos calmamos",
+      "transliteration": "CUanDO la viDA se poNE rUIdo sa, nos caLMAmos",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I love how you check on me",
+      "spanish": "Me encanta que me preguntes cómo estoy",
+      "transliteration": "me enCANta que me preGUNtes cóMO esTOy",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I love your energy, where are you from?",
+      "spanish": "Me encanta tu energía, ¿de dónde eres?",
+      "transliteration": "Me enCANta tu eNERgia, de DONde eRES?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "What are you like on a first date?",
+      "spanish": "¿Cómo eres en una primera cita?",
+      "transliteration": "CoMO eRES en una priMEr a CIta?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I feel comfortable with you, actually.",
+      "spanish": "Con vos me siento cómodo, la verdad.",
+      "transliteration": "Con vos me sienTo COModo, la verDAD.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Can I take you out this weekend?",
+      "spanish": "¿Te puedo invitar a salir este fin de semana?",
+      "transliteration": "Te pueDO inVI tar a saLIR es te fin de seMAna?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Your texts make my day, seriously.",
+      "spanish": "Tus mensajes me alegran el día, en serio.",
+      "transliteration": "Tus menSAjes me aleGRan el DÍA, en SErio.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I want to know what matters to you.",
+      "spanish": "Quiero saber qué es lo que más te importa.",
+      "transliteration": "KIE ro sa BER qué es lo que más te imPOR ta.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Let’s pick a place, I’ll handle it.",
+      "spanish": "Elijamos un lugar, yo me encargo.",
+      "transliteration": "eLIja mos un LUgar, yo me enCARgo.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I have a stroller, where can I check it?",
+      "spanish": "Tengo un cochecito, ¿dónde puedo facturarlo?",
+      "transliteration": "Tengo un cochecito, donde puedo facturarlo?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "My suitcase is damaged, what now?",
+      "spanish": "Mi maleta está dañada, ¿y ahora qué hago?",
+      "transliteration": "Mi maleta esta DAnada, y ahora que hago?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Can I upgrade my seat at the desk?",
+      "spanish": "¿Puedo actualizar mi asiento en el mostrador?",
+      "transliteration": "Puedo ACTUalizar mi asiento en el mostrador?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "How do I get to Terminal Two?",
+      "spanish": "¿Cómo llego a la terminal dos?",
+      "transliteration": "Como llego a la terMINal dos?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Is there a quiet place to rest?",
+      "spanish": "¿Hay un lugar tranquilo para descansar?",
+      "transliteration": "Hay un LUgar tranquiLO para descansar?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I need help with a baggage cart.",
+      "spanish": "Necesito ayuda con un carrito de equipaje.",
+      "transliteration": "NEcecito ayuda con un carRITO de equipaje.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "What time is boarding for my row?",
+      "spanish": "¿A qué hora empieza el embarque para mi fila?",
+      "transliteration": "A que hora emPIeza el emBARque para mi fila?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I want you, not just attention.",
+      "spanish": "Quiero verte a ti, no solo atención.",
+      "transliteration": "KieRo VER-te a ti, no SO-lo atEN-sion.",
+      "category": "Love",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I feel yours when you are near.",
+      "spanish": "Me siento tuya cuando estás cerca.",
+      "transliteration": "Me SIen-to TÚ-ya wan-do ES-tas CER-ca.",
+      "category": "Love",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Let’s forgive, then start again.",
+      "spanish": "Perdonemos y empecemos de nuevo.",
+      "transliteration": "per-do-NE-mos ee em-pe-SE-mos de NUE-vo.",
+      "category": "Love",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I choose calm love over drama.",
+      "spanish": "Elijo un amor tranquilo, no drama.",
+      "transliteration": "e-LI-jo un aMOR tran-QUI-lo, no DRÁ-ma.",
+      "category": "Love",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I’m proud of how you show up.",
+      "spanish": "Me enorgullece cómo te presentas.",
+      "transliteration": "me en-or-gu-LLE-se có-mo te pre-sen-tas.",
+      "category": "Love",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I want your pace, not mine.",
+      "spanish": "Quiero tu ritmo, no el mío.",
+      "transliteration": "KieRo tu RÍt-mo, no el MÍ-o.",
+      "category": "Love",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "When you’re quiet, I understand.",
+      "spanish": "Cuando estás callado, te entiendo.",
+      "transliteration": "wan-do ES-tas ka-LLA-do, te en-TIEN-do.",
+      "category": "Love",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Any vegan options tonight?",
+      "spanish": "Tienen opciones veganas hoy?",
+      "transliteration": "TIE-nen O-Pcio-nes VE-ga-nas HOY?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Can we get it less salty?",
+      "spanish": "Podemos pedirlo con menos sal, por favor?",
+      "transliteration": "po-de-MOS pe-dir-lo con ME-nos sal, por FA-vor?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "What’s the freshest salad you have?",
+      "spanish": "Cuál es la ensalada más fresca que tienen?",
+      "transliteration": "CUal es la en-sa-la-da MAS fres-ca que TIE-nen?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Do you have rice or potatoes?",
+      "spanish": "Tienen arroz o papas?",
+      "transliteration": "tie-nen A-rróz o PA-pas?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Can I add extra cheese?",
+      "spanish": "Puedo agregar queso extra, por favor?",
+      "transliteration": "pue-DO a-gre-GAR QUE-so EKS-tra, por FA-vor?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Is the water free here?",
+      "spanish": "El agua es gratis aquí?",
+      "transliteration": "el A-gua es GRA-tis A-quí?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "I’d like it medium, not well done.",
+      "spanish": "Quisiera el punto medio, no bien hecho.",
+      "transliteration": "ki-sie-ra el pun-to ME-dio, no bien HE-cho.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Breathe in, then exhale slowly.",
+      "spanish": "Inhala, luego exhala despacio.",
+      "transliteration": "inHALA, LUEgo eXHAla desPACHio",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Hear one sound, let it pass.",
+      "spanish": "Escucha un solo sonido, deja que pase.",
+      "transliteration": "esCUcha uN SOlo soNIdo, deJA que paSE",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Uncross your arms, loosen up.",
+      "spanish": "Descansa los brazos, suelta los hombros.",
+      "transliteration": "deSCANsa los BRAzos, suELta los HOMbros",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Look for color, any color.",
+      "spanish": "Busca un color, cualquiera.",
+      "transliteration": "BUSca un COlor, cualQUieRa",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Practice one kind thought right now.",
+      "spanish": "Dite una frase amable en voz baja.",
+      "transliteration": "DIte uNA FRAse aMAble en voz BAja",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Name the moment, not the story.",
+      "spanish": "Nombra lo que pasa, sin la historia.",
+      "transliteration": "nomBRA lo que paSA, sin la HIStoria",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Let your eyes rest on one thing.",
+      "spanish": "Deja que tus ojos descansen en algo.",
+      "transliteration": "deJA que tus Ojos desCANsen en ALgo",
+      "category": "Mindfulness",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Lead with value, then results",
+      "spanish": "Lidera con valor y luego vienen los resultados.",
+      "transliteration": "LIde ra con VA lor y lue go vie nen los re SUl ta dos.",
+      "category": "Success",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Celebrate progress, not just milestones",
+      "spanish": "Celebra el progreso, no solo los hitos.",
+      "transliteration": "ce LE bra el pro GRe SO, no so lo los HI tos.",
+      "category": "Success",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Make the hard choice, first",
+      "spanish": "Toma la decisión difícil primero.",
+      "transliteration": "to MA la de CI sión DI fí cil PRI me ro.",
+      "category": "Success",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Turn feedback into action today",
+      "spanish": "Convierte el feedback en acción hoy.",
+      "transliteration": "kon VEr te el FEED bak en ak SIÓN HOY.",
+      "category": "Success",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Say yes to the next step",
+      "spanish": "Di que sí al siguiente paso.",
+      "transliteration": "di ke SI al SI guien te PASO.",
+      "category": "Success",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Keep your promises, even small",
+      "spanish": "Cumple tus promesas, incluso las pequeñas.",
+      "transliteration": "kum PLE tus pro ME sas, in Klu so las PE ke ñas.",
+      "category": "Success",
+      "generated_at": "2026-11-28T22:32:20.726298"
+    },
+    {
+      "english": "Choose one goal, focus fully",
+      "spanish": "Elige un solo objetivo y enfócate por completo.",
+      "transliteration": "E LI ge un SO lo ob XE ti VO y en FO ca te por kom PLE to.",
+      "category": "Success",
+      "generated_at": "2026-11-28T22:32:20.726298"
     }
   ],
-  "last_updated": "2026-11-28T00:06:50.556306"
+  "last_updated": "2026-11-28T22:32:20.726298"
 }
