@@ -26855,7 +26855,399 @@
       "transliteration": "MI-ro el ka- len-da-rio, y re-SPI-ro.",
       "category": "Daily Routine",
       "generated_at": "2026-11-29T22:44:52.193800"
+    },
+    {
+      "english": "I keep going, even slowly.",
+      "spanish": "Sigo adelante, incluso despacio.",
+      "transliteration": "SI-go a-de-LAN-te, in-clu-so des-PА-си-o",
+      "category": "Perseverance",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I can do this one task.",
+      "spanish": "Puedo con esta tarea, solo una.",
+      "transliteration": "PUE-do CON es-ta TA-re-a, SO-lo u-na",
+      "category": "Perseverance",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I revisit the basics and persist.",
+      "spanish": "Vuelvo a lo básico y sigo.",
+      "transliteration": "VUEl-vo a lo BA-si-co y SIG-o",
+      "category": "Perseverance",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I fail, then I learn fast.",
+      "spanish": "Fracaso, y luego aprendo rápido.",
+      "transliteration": "FRA-ca-so, y LUE-go a-prEN-do RА-pi-do",
+      "category": "Perseverance",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I won’t rush, I’ll stay steady.",
+      "spanish": "No lo apresuro, me mantengo firme.",
+      "transliteration": "No lo a-pre-su-ro, me man-ten-go FIR-me",
+      "category": "Perseverance",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Today’s hard, but I adapt.",
+      "spanish": "Hoy es difícil, pero me adapto.",
+      "transliteration": "OY es di-fi-CIL, pe-ro me a-DAp-to",
+      "category": "Perseverance",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I plan, then I show up again.",
+      "spanish": "Planifico, y vuelvo a presentarme.",
+      "transliteration": "pla-ni-FI-co, y VUEL-vo a pre-sen-TAR-me",
+      "category": "Perseverance",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I do this to grow, not rush.",
+      "spanish": "Lo hago para crecer, no para correr.",
+      "transliteration": "Lo haGO para CRE-cer, no para coRRE-r.",
+      "category": "Purpose",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "My purpose is useful, today.",
+      "spanish": "Mi propósito es ser útil, hoy.",
+      "transliteration": "Mi pro-PÓ-si-to es ser Ú-TIL, hoy.",
+      "category": "Purpose",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I choose this because it matters.",
+      "spanish": "Elijo esto porque importa.",
+      "transliteration": "E-lI-jo ES-to por-que iM-POR-ta.",
+      "category": "Purpose",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I act with intention, step by step.",
+      "spanish": "Actúo con intención, paso a paso.",
+      "transliteration": "AC-tú-o con inTEN-ción, PA-so a PA-so.",
+      "category": "Purpose",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I’m building a life I respect.",
+      "spanish": "Estoy construyendo una vida que respeto.",
+      "transliteration": "Es-toi cons-tru-YEN-do u-na VI-da que res-PE-to.",
+      "category": "Purpose",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "This is my commitment, not a mood.",
+      "spanish": "Esto es mi compromiso, no una moda.",
+      "transliteration": "ES-to es mi com-promI-so, no u-na MO-da.",
+      "category": "Purpose",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I do what aligns with my goals.",
+      "spanish": "Hago lo que encaja con mis metas.",
+      "transliteration": "aGO lo que en-KÁ-ha con mis ME-tas.",
+      "category": "Purpose",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "The sky looks dramatic today, doesn’t it?",
+      "spanish": "El cielo se ve dramático hoy, ¿no?",
+      "transliteration": "el CIE-lo se ve dra-MA-ti-co HOY, no",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I can hear the rain nearby.",
+      "spanish": "Puedo oír la lluvia cerca.",
+      "transliteration": "PUe-do o-IR la Llu-via CER-ca",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I’m loving the cooler evening air.",
+      "spanish": "Me encanta el aire fresco de la tarde.",
+      "transliteration": "me en-can-ta el AI-re FRES-co de la TAR-de",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "My windows are foggy this morning.",
+      "spanish": "Las ventanas están empañadas esta mañana.",
+      "transliteration": "las VEN-ta-nas es-TAN em-pa-ÑA-das es-ta ma-ÑA-na",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Do you hear thunder, or just wind?",
+      "spanish": "¿Escuchas truenos, o es solo viento?",
+      "transliteration": "es-CU-CHAS TRUe-nos, o es SO-lo Vien-to",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Clouds are rolling in, I think.",
+      "spanish": "Creo que se vienen nubes.",
+      "transliteration": "CRE-o que se VIE-nen nu-bes",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "The sunset is way too beautiful.",
+      "spanish": "El atardecer está demasiado bonito.",
+      "transliteration": "el a-taR-de-cer es-ta de-ma-SIA-do bOI-to",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Where can we grab some snacks?",
+      "spanish": "¿Dónde podemos agarrar algo de picar?",
+      "transliteration": "Donde podemos AGARRar alGO de PiCAR?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "That music makes me want to dance.",
+      "spanish": "Esa música me dan ganas de bailar.",
+      "transliteration": "Esa MU-sí-ca me dan ga-NAS de bai-LAR",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I brought dessert, I hope you love it.",
+      "spanish": "Traje postre, espero que te encante.",
+      "transliteration": "TRa-je POS-tre, es-pe-ro que te enCAN-te",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Let’s start with a toast to everyone.",
+      "spanish": "Empecemos con un brindis por todos.",
+      "transliteration": "Em-pe-ce-mos con un BRIN-dis por TO-dos",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Can you pass the napkins, please?",
+      "spanish": "¿Me pasas las servilletas, por favor?",
+      "transliteration": "Me pa-SAS las ser-viLLE-tas, por FA-VOR?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Who invited the magician, I’m amazed!",
+      "spanish": "¿Quién invitó al mago? Estoy flipando.",
+      "transliteration": "Quien in-VI-tó al MA-go? Es-toy FLIP-an-do",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I saved you a drink, enjoy!",
+      "spanish": "Te guardé una bebida, ¡disfrútala!",
+      "transliteration": "Te guar-DÉ u-na BE-bí-da, DIS-fru-ta-la!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Thanks for covering for me today",
+      "spanish": "Gracias por cubrirme hoy",
+      "transliteration": "GRAcias por cuBRIRme HOY",
+      "category": "Gratitude",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I’m grateful you remembered that for me",
+      "spanish": "Gracias por acordarte de eso por mí",
+      "transliteration": "GRAcias por aCORdarTE de ESO por mi",
+      "category": "Gratitude",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "You saved me a big headache",
+      "spanish": "Me ahorraste un gran dolor de cabeza",
+      "transliteration": "me aHORraste un GRAN doLOR de CAbeza",
+      "category": "Gratitude",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Thank you for the quick reply",
+      "spanish": "Gracias por tu respuesta rápida",
+      "transliteration": "GRAcias por tu resPUEsta ráPIda",
+      "category": "Gratitude",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I appreciate you checking the details",
+      "spanish": "Gracias por revisar los detalles",
+      "transliteration": "GRAcias por reVIsar los deTAlles",
+      "category": "Gratitude",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "You made it feel safe and easy",
+      "spanish": "Hiciste que se sintiera seguro y fácil",
+      "transliteration": "iCISte que se SINtiera seGUro y FÁcil",
+      "category": "Gratitude",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Thanks for being honest with me",
+      "spanish": "Gracias por decirme la verdad",
+      "transliteration": "GRAcias por deCirme la VERdad",
+      "category": "Gratitude",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Make it fun, even for two minutes.",
+      "spanish": "Hazlo divertido, incluso por dos minutos.",
+      "transliteration": "HAZ-lo di-ver-ti-do, in-CLU-so por dos MI-nu-tos.",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Pick one word you want today.",
+      "spanish": "Elige una palabra que quieras hoy.",
+      "transliteration": "E-LI-ge u-na PA-la-bra que QUIe-ras HOY.",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "You don’t need perfect, just persistent.",
+      "spanish": "No necesitas perfección, necesitas constancia.",
+      "transliteration": "No ne-ce-SI-tas per-fec-CIÓN, ne-ce-SI-tas CONS-tan-cia.",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Say it once, then say it again.",
+      "spanish": "Dilo una vez, y luego dilo otra vez.",
+      "transliteration": "DI-lo u-na VEZ, y lue-go di-lo o-tra VEZ.",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Walk, listen, repeat, without pressure.",
+      "spanish": "Camina, escucha y repite, sin presión.",
+      "transliteration": "CA-mi-na, ES-cu-cha y re PI-te, sin pre-SIÓN.",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Progress counts, even when it feels slow.",
+      "spanish": "El progreso cuenta, aunque se sienta lento.",
+      "transliteration": "El pro-GRE-so CUEN-ta, aun-que se sien-ta len-to.",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Your effort is the real lesson.",
+      "spanish": "Tu esfuerzo es la lección verdadera.",
+      "transliteration": "Tu ES-fuer-zo es la lec-CIÓN ver-da-de-ra.",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I feel lonely, even among people.",
+      "spanish": "Me siento sola, incluso entre gente.",
+      "transliteration": "Me siento SOLA, in-clu-so EN-tre GEN-te.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "My chest feels heavy right now.",
+      "spanish": "Ahora mi pecho se siente pesado.",
+      "transliteration": "Aho-ra mi PE-cho se SIEN-te PE-sa-do.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I’m scared of getting it wrong.",
+      "spanish": "Me da miedo equivocarme.",
+      "transliteration": "Me da MIE-do e-qui-VO-car-me.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I need a reset, not answers.",
+      "spanish": "Necesito un reseteo, no respuestas.",
+      "transliteration": "Ne-ce-si-to un re-se-TE-o, no res-PUES-tas.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I miss you, but I’m okay.",
+      "spanish": "Te extraño, pero estoy bien.",
+      "transliteration": "Te ex-TRA-ño, pe-ro ES-toy BIEN.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I’m proud, and still nervous.",
+      "spanish": "Estoy orgulloso, y aun así nervioso.",
+      "transliteration": "Es-toy or-gu-LLO-so, y aUN a-SÍ ner-VIO-so.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I’m disappointed, but I won’t quit.",
+      "spanish": "Estoy decepcionado, pero no me rindo.",
+      "transliteration": "Es-toy de-seP-sio-NA-do, pe-ro no me RIN-do.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I start where I am, not perfect.",
+      "spanish": "Empiezo donde estoy, no donde sería perfecto.",
+      "transliteration": "em-PIE-zo DON-de ES-toi, no DON-de se-RÍ-a PER-fec-too",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I write the next right action.",
+      "spanish": "Escribo la siguiente acción correcta.",
+      "transliteration": "es-KRI-bo la SI-guien-te ak-SIÓN KOR-rec-ta",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I let discomfort teach me, quietly.",
+      "spanish": "Dejo que la incomodidad me enseñe, en calma.",
+      "transliteration": "de-LÓ ke la in-com-o-di-DAD me en-SeÑE, en KAL-ma",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I name my emotion without drama.",
+      "spanish": "Pongo nombre a lo que siento, sin drama.",
+      "transliteration": "PON-go NOM-bre a lo KE sien-to, sin DRÁ-ma",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I clean one habit loop today.",
+      "spanish": "Ajusto un ciclo de hábito hoy.",
+      "transliteration": "a-HUS-to oon SI-culo de Á-bi-to HOY",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I choose effort over urgency.",
+      "spanish": "Elijo el esfuerzo antes que la urgencia.",
+      "transliteration": "e-LI-ho el es-FUER-so an-TES que la ur-HEN-sia",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "I practice recovery, not only winning.",
+      "spanish": "Practico la recuperación, no solo ganar.",
+      "transliteration": "PRAK-ti-co la re-ku-pe-ra-CIÓN, no SO-lo GAN-ar",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-01T06:58:49.807125"
     }
   ],
-  "last_updated": "2026-11-29T22:44:52.193800"
+  "last_updated": "2026-12-01T06:58:49.807125"
 }
