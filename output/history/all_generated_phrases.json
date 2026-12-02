@@ -27247,7 +27247,399 @@
       "transliteration": "PRAK-ti-co la re-ku-pe-ra-CIÓN, no SO-lo GAN-ar",
       "category": "Self Improvement",
       "generated_at": "2026-12-01T06:58:49.807125"
+    },
+    {
+      "english": "Can I get a city map?",
+      "spanish": "Me puede dar un mapa de la ciudad?",
+      "transliteration": "me pueDE dar un maPA de la SIUDad?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "How do I request extra blankets?",
+      "spanish": "Cómo puedo pedir mantas extra?",
+      "transliteration": "COmo pueDO peDIR MANtas EXtra?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Is there a washer and dryer here?",
+      "spanish": "Tienen lavadora y secadora en el hotel?",
+      "transliteration": "tieNen laVAdoRA i secaDOra en el oTEL?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Where can I buy water on site?",
+      "spanish": "Dónde puedo comprar agua aquí?",
+      "transliteration": "DONde pueDO comPRAR aGUA aQUI?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Is the room accessible by elevator?",
+      "spanish": "La habitación es accesible en ascensor?",
+      "transliteration": "la aBiTaCION es akseSIble en ascenSOR?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Do you allow early check-in?",
+      "spanish": "Permiten hacer el check-in temprano?",
+      "transliteration": "perMIten aCER el chekIN TEMprano?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Is breakfast vegetarian friendly here?",
+      "spanish": "El desayuno es apto para vegetarianos?",
+      "transliteration": "el desAYuNO es APto paRa vegeTAriANos?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "At the fair, we try candied nuts",
+      "spanish": "En la feria probamos nueces acarameladas",
+      "transliteration": "En la FE-RIA pro-ba-mos NUE-ces a-ca-ra-me-la-das",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "We write wishes on ribbons and tie them up",
+      "spanish": "Escribimos deseos en cintas y los atamos al árbol",
+      "transliteration": "Es-CRI-bi-mos de-SE-OS en CIN-tas y los a-ta-mos al ÁR-bol",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Before a show, we clap for luck",
+      "spanish": "Antes del espectáculo aplaudimos para atraer suerte",
+      "transliteration": "AN-tes del es-PEC-ta-cu-lo a-PLAU-di-mos pa-ra a-TRA-er SUER-te",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "We share a table blessing at lunch",
+      "spanish": "Damos gracias en voz alta antes del primer bocado",
+      "transliteration": "DA-mos GRA-cias en VOZ al-ta AN-tes del pri-MER bo-ca-do",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "On Candlemas, we bring candles to church",
+      "spanish": "El día de la Candelaria llevamos velas a la iglesia",
+      "transliteration": "El dí-a de la can-de-LÍ-a lle-va-mos VEL-as a la I-gle-sia",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "We sing along with the radio on Sundays",
+      "spanish": "Los domingos cantamos con la música de la radio",
+      "transliteration": "Los DO-min-gos can-ta-mos con la MÚ-si-ca de la ra-DIO",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "After mass, we visit neighbors with sweets",
+      "spanish": "Después de misa, llevamos dulces a los vecinos",
+      "transliteration": "Des-PUés de mi-SA, lle-va-mos DUL-ces a los ve-CI-nos",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I need a doctor’s note, please",
+      "spanish": "Necesito una nota médica, por favor.",
+      "transliteration": "NeceSITO una NOta MÉDica, por FAvor.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Is the pharmacy open right now?",
+      "spanish": "¿La farmacia está abierta ahora mismo?",
+      "transliteration": "La farmaCIA esTÁ aBIErta aHOra MISmo?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I’m looking for allergy relief",
+      "spanish": "Estoy buscando algo para la alergia.",
+      "transliteration": "EStoy busCANdo alGO para la alERGia.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Do you have liquid medicine?",
+      "spanish": "¿Tienen medicina en jarabe?",
+      "transliteration": "TieNEN meDIcina en jaRAbe?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Can you help me compare prices?",
+      "spanish": "¿Me ayuda a comparar precios entre opciones?",
+      "transliteration": "Me ayuDA a comPARar preCIOS enTre opCIOnes?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I need the pharmacist’s recommendation",
+      "spanish": "Quiero la recomendación del farmacéutico.",
+      "transliteration": "KIEro la rekoMenDAcion del farmaCÉuTIKO.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "How do I take it with food?",
+      "spanish": "¿Se toma con comida o en ayunas?",
+      "transliteration": "Se TOma kon KOmiDa o en aYÚnas?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I choose courage over comfort.",
+      "spanish": "Elijo el valor en lugar de la comodidad.",
+      "transliteration": "e-LI-ho el VA-lor en LUGAR de la co-mo-DI-dad",
+      "category": "Strength",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Even shaky, I move with purpose.",
+      "spanish": "Aunque tiemble, avanzo con propósito.",
+      "transliteration": "AUN-que TI-em-ble, a-VAN-zo kon PRO-pó-si-to",
+      "category": "Strength",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I don’t need perfect to be brave.",
+      "spanish": "No necesito ser perfecta para ser valiente.",
+      "transliteration": "no ne-se-si-to ser PER-fec-ta pa-ra ser va-LI-en-te",
+      "category": "Strength",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I let fear talk, not drive.",
+      "spanish": "Dejo que el miedo hable, no que maneje.",
+      "transliteration": "DE-xo que el MIE-do ha-BLE, no que ma-NE-he",
+      "category": "Strength",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I take control of my mornings.",
+      "spanish": "Me hago cargo de mis mañanas.",
+      "transliteration": "me ha-go KAR-go de mis ma-ÑA-nas",
+      "category": "Strength",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I recover, then I refine my plan.",
+      "spanish": "Me recupero, y luego ajusto el plan.",
+      "transliteration": "me re-ku-PЕ-ro, i lue-go a-XU-sto el plan",
+      "category": "Strength",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I practice discipline, not motivation.",
+      "spanish": "Practico la disciplina, no solo la motivación.",
+      "transliteration": "PRAK-ti-ko la dis-si-PLI-na, no SO-lo la mo-ti-va-CIÓN",
+      "category": "Strength",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Hi, can you talk for a sec?",
+      "spanish": "Hola, ¿puedes hablar un momento?",
+      "transliteration": "OH-la, PUED-es HAH-blar un MO-men-to?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I’ll send the details by text.",
+      "spanish": "Te envío los detalles por mensaje.",
+      "transliteration": "te en-YO loS de-TA-lles por men-SAH-he",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Please reply when you see this.",
+      "spanish": "Por favor, respóndeme cuando lo veas.",
+      "transliteration": "por FA-vor, res-PON-de-me KAN-do lo VE-as.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I tried calling, your line is busy.",
+      "spanish": "Intenté llamarte, tu línea está ocupada.",
+      "transliteration": "in-ten-TÉ ya-mar-te, tu LÍ-nea es-TÁ o-KU-pa-da.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Can we handle this over WhatsApp?",
+      "spanish": "¿Podemos hablar por WhatsApp?",
+      "transliteration": "po-DE-mos ah-BLAR por wahts-AHP?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I just got your message, thanks!",
+      "spanish": "Acabo de ver tu mensaje, ¡gracias!",
+      "transliteration": "a-KA-bo de ver tu men-SAH-he, GRA-syas!",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Call me after you finish work.",
+      "spanish": "Llámame cuando termines de trabajar.",
+      "transliteration": "ya-MA-me KAN-do teR-mi-nes de tra-ba-HAR.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "No mames, de verdad?",
+      "spanish": "No mames, ¿en serio?",
+      "transliteration": "No mames, EN se-ri-o?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I’m down, tell me more",
+      "spanish": "Va, suéltame los detalles",
+      "transliteration": "Va, SUEL-ta-me los de-TA-lles",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "That’s a vibe, honestly",
+      "spanish": "Esa onda es real",
+      "transliteration": "E-sa ON-da es REAL",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Don’t stress, I got you",
+      "spanish": "No te preocupes, te jalo",
+      "transliteration": "No te PREO-cu-pes, te JA-lo",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "For real, no cap",
+      "spanish": "Te juro que es verdad, ni modo",
+      "transliteration": "Te JU-ro que es VER-dad, ni MO-do",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "What’s the move right now?",
+      "spanish": "¿Qué pedo ahorita?",
+      "transliteration": "Qué PE-do a-ho-RI-ta?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "That made me laugh",
+      "spanish": "Me sacaste una sonrisa",
+      "transliteration": "Me sa-CAS-te u-na SO-lri-sa",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "My symptoms started suddenly, please help",
+      "spanish": "Mis síntomas empezaron de repente, por favor ayúdame",
+      "transliteration": "Mis sintomas empeZARon de REPente, por FAvor ayuDAme",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Call an ambulance, I may have asthma",
+      "spanish": "Llama a una ambulancia, podría tener asma",
+      "transliteration": "LlaMA a uNA amBULanCia, poDRÍa teNER ASma",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I have severe abdominal pain, right now",
+      "spanish": "Tengo un dolor abdominal muy fuerte, ahora",
+      "transliteration": "TENgo un doLOR abdoMI nal muy FUERte, AhoRA",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I just got burned, my skin hurts",
+      "spanish": "Me acabo de quemar, me duele la piel",
+      "transliteration": "Me aCAbo de queMAR, me DUEle la PIEL",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I swallowed a battery, please hurry",
+      "spanish": "Me tragué una pila, por favor date prisa",
+      "transliteration": "Me traGUÉ uNA piLA, por FAvor da te PRIsa",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Someone is unconscious, I need help",
+      "spanish": "Alguien está inconsciente, necesito ayuda",
+      "transliteration": "ALguien esTÁ inCONCien te, neCEsiTO AYuDA",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "They are choking, I can’t reach air",
+      "spanish": "Se está atragantando, no entra el aire",
+      "transliteration": "Se esTÁ aTRaGANdan do, no ENtra el AIre",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Let s plan for Sunday afternoon",
+      "spanish": "Planifiquemos el domingo por la tarde.",
+      "transliteration": "Planifike mos el DOMINgo por la TARde.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I m thinking of a museum visit",
+      "spanish": "Estoy pensando en visitar un museo.",
+      "transliteration": "Estoy PENsando en vis i TAR un MU seo.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Want to meet for breakfast somewhere",
+      "spanish": "¿Te apetece desayunar en algún sitio?",
+      "transliteration": "Te a PEte se des ayu nar en aLGUN si tio?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "We could do a quick dinner",
+      "spanish": "Podemos cenar algo rápido.",
+      "transliteration": "Po demos CE nar al go rá pi do.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Should we rent a car for it",
+      "spanish": "¿Conviene alquilar un coche para eso?",
+      "transliteration": "Kon vee ne al KIL ar un KOche pa ra e so?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "I ll check traffic, you decide the route",
+      "spanish": "Yo reviso el tráfico, tú decides la ruta.",
+      "transliteration": "Yo re vi SO el TRÁ fi co, tú de ci des la RÚ ta.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Let s make a backup plan, just in case",
+      "spanish": "Hagamos un plan B, por si acaso.",
+      "transliteration": "A ge mos un plan BEH, por si A ca so.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-02T13:58:22.946580"
     }
   ],
-  "last_updated": "2026-12-01T06:58:49.807125"
+  "last_updated": "2026-12-02T13:58:22.946580"
 }
