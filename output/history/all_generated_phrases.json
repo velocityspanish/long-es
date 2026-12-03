@@ -27639,7 +27639,399 @@
       "transliteration": "A ge mos un plan BEH, por si A ca so.",
       "category": "Making Plans",
       "generated_at": "2026-12-02T13:58:22.946580"
+    },
+    {
+      "english": "Can you set the table tonight?",
+      "spanish": "¿Puedes poner la mesa esta noche?",
+      "transliteration": "Pue-das po-ner la me-sa es-ta no-che?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I m making lunch for everyone.",
+      "spanish": "Estoy preparando el almuerzo para todos.",
+      "transliteration": "Es-toi pre-pa-ran-do el al-muer-zo pa-ra to-dos.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "Let s talk before bed, please.",
+      "spanish": "Hablemos antes de dormir, por favor.",
+      "transliteration": "Ha-ble-mos an-tes de dor-mir, por fa-vor.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "Who cleaned the kitchen already?",
+      "spanish": "¿Quién ya limpió la cocina?",
+      "transliteration": "Quien ya lim-pi-o la co-ci-na?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "We need more paper towels.",
+      "spanish": "Nos hacen falta toallas de papel.",
+      "transliteration": "Nos ha-cen fal-ta to-a-llas de pa-pel.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I m taking out the trash now.",
+      "spanish": "Saco la basura ahora.",
+      "transliteration": "Sa-co la ba-su-ra a-ho-ra.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "The kids fight over the remote.",
+      "spanish": "Los niños se pelean por el control remoto.",
+      "transliteration": "Los ni-ñós se pe-lean por el con-trol re-mo-to.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I let curiosity lead my hands.",
+      "spanish": "Dejo que la curiosidad guíe mis manos.",
+      "transliteration": "DEJO que la CURIOsiDAD guíe mis MANOS.",
+      "category": "Creativity",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I turn boredom into a challenge.",
+      "spanish": "Convierto el aburrimiento en un reto.",
+      "transliteration": "conVIERto el aBUrriMIENto en un RETO.",
+      "category": "Creativity",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I tell myself, make it imperfect.",
+      "spanish": "Me digo, hazlo imperfecto a propósito.",
+      "transliteration": "me DIgo, aZlo imPERfecTO a proPOsiTO.",
+      "category": "Creativity",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I ask, what would surprise me?",
+      "spanish": "Pregunto, ¿qué me sorprendería?",
+      "transliteration": "preGUNto, QUE me sorPREnDEría?",
+      "category": "Creativity",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I pick one constraint and go.",
+      "spanish": "Elijo una restricción y avanzo.",
+      "transliteration": "eLIjo una resTRICción y aVANzo.",
+      "category": "Creativity",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I redesign the same idea differently.",
+      "spanish": "Rediseño la misma idea de otra forma.",
+      "transliteration": "reDIseño la MISma iDEA de oTRA FORma.",
+      "category": "Creativity",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I borrow a problem, then solve it.",
+      "spanish": "Tomo un problema prestado, y lo resuelvo.",
+      "transliteration": "TOmo un PROblema presTAdo, y lo reSOlvo.",
+      "category": "Creativity",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "How do I get to the hospital?",
+      "spanish": "¿Cómo llego al hospital?",
+      "transliteration": "COMO llego al hos-Pi-tal?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "Where is the closest ATM machine?",
+      "spanish": "¿Dónde hay un cajero automático cerca?",
+      "transliteration": "DON-de hay un ca-je-ro au-to-MA-ti-co CER-ca?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "Is there a supermarket around here?",
+      "spanish": "¿Hay algún supermercado por aquí?",
+      "transliteration": "Hay al-GUN su-per-mer-CA-do por A-qui?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "Can you show me on a map?",
+      "spanish": "¿Me puedes enseñar en un mapa?",
+      "transliteration": "me pue-des en-SE-NAR en un ma-pa?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "What bus number goes downtown?",
+      "spanish": "¿Qué número de autobús va al centro?",
+      "transliteration": "Que NU-me-ro de au-to-BUS va al SEN-tro?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "Does this street have a pharmacy?",
+      "spanish": "¿Esta calle tiene farmacia?",
+      "transliteration": "ES-ta ca-lle tie-ne far-ma-CIA?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "How long does it take to walk there?",
+      "spanish": "¿Cuánto tarda en llegar caminando?",
+      "transliteration": "CUAN-to TAR-da en lle-GAR ca-mi-NAN-do?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I grow by doing it messy",
+      "spanish": "Creczco cuando lo hago, aunque salga torpe",
+      "transliteration": "CREZCO cuando lo HAGO, aunQUE salga TORPE",
+      "category": "Growth",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I stretch my comfort zone gently",
+      "spanish": "Soy paciente conmigo, al ampliar mi zona de confort",
+      "transliteration": "Soy PAciente CONmigo, al amPLIAR mi ZOna de conFORT",
+      "category": "Growth",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I start again the moment I slip",
+      "spanish": "Si me fallo, vuelvo a empezar de inmediato",
+      "transliteration": "Si me FAllo, VUELvo a emPEZar de INmediato",
+      "category": "Growth",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "Small routines beat big motivation",
+      "spanish": "Mi progreso viene de rutinas pequeñas, no de motivación gigante",
+      "transliteration": "Mi proGREso vieNE de ruTInas peQUEÑAS, no de moTIVAción giGANte",
+      "category": "Growth",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I celebrate effort, not just results",
+      "spanish": "Celebro el esfuerzo, aunque el resultado tarde",
+      "transliteration": "ceLEbro el ESfuerzo, aunQUE el reSUltado TARde",
+      "category": "Growth",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I learn from one real conversation",
+      "spanish": "En cada conversación, saco una idea nueva y la practico",
+      "transliteration": "En caDA conVERsación, saCO una IDea NUAva y la PRACtico",
+      "category": "Growth",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I rewrite my plan, not my dreams",
+      "spanish": "Ajusto mi plan, sin renunciar a mis metas",
+      "transliteration": "aJUSTo mi PLAN, sin reNUNciar a mis METas",
+      "category": "Growth",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "That was so considerate, thank you.",
+      "spanish": "Eso fue tan considerado, gracias.",
+      "transliteration": "SOH-eh fueh tahn kahn-see-der-AH-thoh, GRAH-syahs",
+      "category": "Kindness",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "You helped me without being asked.",
+      "spanish": "Me ayudaste sin que te lo pidiera.",
+      "transliteration": "meh ah-yoo-DAS-teh seen keh teh lo pee-DYEH-rah",
+      "category": "Kindness",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "Your patience means a lot to me.",
+      "spanish": "Tu paciencia significa muchísimo para mí.",
+      "transliteration": "too pah-see-EN-syah seeg-nee-fee-kah moo-choo for pah-rah mee",
+      "category": "Kindness",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "You checked, and you cared, too.",
+      "spanish": "Consultaste, y te importó también.",
+      "transliteration": "kohnsool-tah-steh, ee teh eem-pohr-TOH too- BEEEN",
+      "category": "Kindness",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "Thanks for noticing I was overwhelmed.",
+      "spanish": "Gracias por notar que estaba abrumado.",
+      "transliteration": "GRAH-syahs por noh-TAR keh es-tah-bah ah-broo-MAH-doh",
+      "category": "Kindness",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I felt respected, and that helped.",
+      "spanish": "Me sentí respetado, y eso me ayudó.",
+      "transliteration": "meh sen-TEE reh-speh-TAH-doh, ee EH-soh meh ah-yoo-DOH",
+      "category": "Kindness",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "You made room for me, really.",
+      "spanish": "Me abriste espacio, de verdad.",
+      "transliteration": "meh ah-BREE-steh es-PAH-syoh, deh VER-dahd",
+      "category": "Kindness",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I can pause and breathe first.",
+      "spanish": "Puedo hacer una pausa y respirar primero.",
+      "transliteration": "Puedo hacer una PAU-sa y res-pi-RAR pri-ME-ro.",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I trust the effort, not perfection.",
+      "spanish": "Confío en el esfuerzo, no en la perfección.",
+      "transliteration": "Con-FÍ-o en el es-FUER-zo, no en la per-FEC-CIÓN.",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I’ll stand by my decision.",
+      "spanish": "Voy a sostener mi decisión.",
+      "transliteration": "Voy a sos-TEN-er mi de-CI-sión.",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "Even if I’m unsure, I move.",
+      "spanish": "Aunque dude, avanzo igualmente.",
+      "transliteration": "AuN-que DU-de, a-VAN-zo i-GUAL-men-te.",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I own my mistakes, then adjust.",
+      "spanish": "Asumo mis errores, y ajusto el rumbo.",
+      "transliteration": "A-SU-mo mis e-RRO-res, y a-JUS-to el RUM-bo.",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I don’t need to prove everything.",
+      "spanish": "No necesito demostrarlo todo.",
+      "transliteration": "No ne-CЕ-si-to de-MOS-trar-lo TO-do.",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "My boundaries are valid, full stop.",
+      "spanish": "Mis límites son válidos, punto.",
+      "transliteration": "Mis LI-mi-tes son VÁ-li-dos, pun-to.",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I join Saturday morning yoga classes",
+      "spanish": "Me apunto a clases de yoga los sábados por la mañana.",
+      "transliteration": "Me apunto a claSES de YOga los SÁbaDOS por la MAnaNA.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I learn new recipes from YouTube",
+      "spanish": "Aprendo recetas nuevas mirando videos en YouTube.",
+      "transliteration": "aPREnDO reCETas NUEvas MIranDO viDEos en YOuTUBE.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I try stand-up comedy at small clubs",
+      "spanish": "Voy a ver comedia de pie en clubes pequeños.",
+      "transliteration": "VOY a VER coMEdiA de PIE en KLUBes PEQUEños.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I take photos when the light hits",
+      "spanish": "Hago fotos cuando la luz se pone bonita.",
+      "transliteration": "haGO FOtos CUanDO la LUZ se poNE boNIta.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I play online trivia with friends",
+      "spanish": "Juego trivia en línea con amigos.",
+      "transliteration": "JUego TRIvia en LÍnea con aMÍgos.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I go swimming when I need calm",
+      "spanish": "Me voy a nadar cuando necesito calma.",
+      "transliteration": "me VOY a naDAR CUanDO neCEsito CALma.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I volunteer at the animal shelter",
+      "spanish": "Voluntario en el refugio de animales, los fines de semana.",
+      "transliteration": "volunTAryo en el reFUgio de aNImaLES, los FINes de seMÁna.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "Joy arrives when I move my body",
+      "spanish": "La alegría llega cuando muevo el cuerpo",
+      "transliteration": "La a-le-gri-a lle-ga cuan-do mue-vo el CUER-po",
+      "category": "Joy",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I take joy in one good song",
+      "spanish": "Me quedo con la alegría de una buena canción",
+      "transliteration": "Me QUE-do con la a-le-gri-a de u-na BUE-na CAN-ción",
+      "category": "Joy",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "Joy is setting boundaries with love",
+      "spanish": "La alegría también es poner límites con cariño",
+      "transliteration": "La a-le-gri-a tam-biÉn es po-ner LÍ-mi-tes con ca-RI-ño",
+      "category": "Joy",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I stop rushing, and smile at myself",
+      "spanish": "Dejo de correr, y me sonrío",
+      "transliteration": "De-jo de co-RRER, y me son-RÍ-o",
+      "category": "Joy",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "Joy shows up in my gratitude list",
+      "spanish": "La alegría aparece en mi lista de gratitud",
+      "transliteration": "La a-le-gri-a a-pa-re-ce en mi LIS-ta de gra-TI-TUD",
+      "category": "Joy",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I share warmth, even with strangers",
+      "spanish": "Puedo regalar calidez, incluso a un desconocido",
+      "transliteration": "Pue-do re-ga-LAR ca-LI-dez, IN-clu-so a un des-co-no-CI-do",
+      "category": "Joy",
+      "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "Joy is choosing rest without guilt",
+      "spanish": "La alegría es descansar sin culpa",
+      "transliteration": "La a-le-gri-a es des-can-sar sin CUL-pa",
+      "category": "Joy",
+      "generated_at": "2026-12-03T18:17:28.706298"
     }
   ],
-  "last_updated": "2026-12-02T13:58:22.946580"
+  "last_updated": "2026-12-03T18:17:28.706298"
 }
