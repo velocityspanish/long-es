@@ -28031,7 +28031,399 @@
       "transliteration": "La a-le-gri-a es des-can-sar sin CUL-pa",
       "category": "Joy",
       "generated_at": "2026-12-03T18:17:28.706298"
+    },
+    {
+      "english": "I ground myself before replying",
+      "spanish": "Me enraizo antes de responder.",
+      "transliteration": "Me ENRAIzo antes de resPONder.",
+      "category": "Balance",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I switch gears, not my goals",
+      "spanish": "Cambio de marcha, no cambio de objetivos.",
+      "transliteration": "CAMbio de MARcha, no CAMbio de oBJEtiVOS.",
+      "category": "Balance",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I pause, then choose the kind response",
+      "spanish": "Hago una pausa, y elijo una respuesta amable.",
+      "transliteration": "HaGO una PAu sa, y eLIjo una resPUEsta aMABle.",
+      "category": "Balance",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "My body gets a say too",
+      "spanish": "Mi cuerpo también tiene voz.",
+      "transliteration": "Mi CUERpo TAMbién tieNE voz.",
+      "category": "Balance",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I trade scrolling for real presence",
+      "spanish": "Cambio el scroll por presencia de verdad.",
+      "transliteration": "CAMbio el SKROL por pre SENcia de VERdad.",
+      "category": "Balance",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I keep momentum with gentle limits",
+      "spanish": "Sostengo el ritmo con límites suaves.",
+      "transliteration": "SosTENgo el RITmo con LÍMi tes SUaVes.",
+      "category": "Balance",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Enough focus, then a quick reset",
+      "spanish": "Concentro un rato, y luego me reinicio un momento.",
+      "transliteration": "Con SENtro un RA to, y LUEgo me reI NIIcio un MOmen to.",
+      "category": "Balance",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I feel proud of little progress.",
+      "spanish": "Me siento orgulloso de un progreso pequeño.",
+      "transliteration": "Me siENto orGUlloSO de un proGREso PEqueño.",
+      "category": "Happiness",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "My heart softens when I listen.",
+      "spanish": "Mi corazón se ablanda cuando escucho.",
+      "transliteration": "Mi coRAZón se abLANda cuanDO esCUcho.",
+      "category": "Happiness",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "A sincere compliment brightens my day.",
+      "spanish": "Un cumplido sincero ilumina mi día.",
+      "transliteration": "Un cumPLIdo SINcero iLUmina mi DÍa.",
+      "category": "Happiness",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I tidy up, and my mind calms.",
+      "spanish": "Ordeno un poco, y mi mente se calma.",
+      "transliteration": "ORdeNo un POco, y mi MENte se CALma.",
+      "category": "Happiness",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Walking outside clears my thoughts fast.",
+      "spanish": "Salir a caminar limpia mis pensamientos rápido.",
+      "transliteration": "SaLIR a caMINar LIMpia mis penSAmientos RÁpiDo.",
+      "category": "Happiness",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I hugged someone and felt lighter.",
+      "spanish": "Abrazar a alguien me dejó más ligero.",
+      "transliteration": "aBRAzar a alGUien me deJÓ más LIGero.",
+      "category": "Happiness",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I let myself rest without guilt.",
+      "spanish": "Me permito descansar sin culpa.",
+      "transliteration": "Me perMIto desCANsar SIN culPA.",
+      "category": "Happiness",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "What’s the exchange rate today?",
+      "spanish": "¿Cuál es el tipo de cambio hoy?",
+      "transliteration": "KUA-l es el TI-po de CAM-bio HOY",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Do you offer a student account?",
+      "spanish": "¿Tienen cuenta para estudiantes?",
+      "transliteration": "TIe-nen Kuen-ta pa-ra es-tu-DIAN-tes",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "How do I activate my debit card?",
+      "spanish": "¿Cómo activo mi tarjeta de débito?",
+      "transliteration": "COM-o ac-TI-vo mi TAR-je-ta de DE-bi-to",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I need a bank statement, please.",
+      "spanish": "Necesito un extracto bancario, por favor.",
+      "transliteration": "ne-SE-si-to un ex-TRAK-to BAN-ca-rio, por FA-bor",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Can you freeze my card right now?",
+      "spanish": "¿Puedes bloquear mi tarjeta ahora mismo?",
+      "transliteration": "PUE-des blo-KE-ar mi TAR-je-ta a-O-ra MIS-mo",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Where can I deposit a check?",
+      "spanish": "¿Dónde puedo ingresar un cheque?",
+      "transliteration": "DON-de PUE-do in-GRE-sar un CHE-ke",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "How much cash can I withdraw daily?",
+      "spanish": "¿Cuánto efectivo puedo retirar al día?",
+      "transliteration": "KWAN-to e-fek-TI-vo PUE-do re-TI-rar al DI-a",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I trade tension for steadiness, now",
+      "spanish": "Cambio la tensión por calma, ahora",
+      "transliteration": "KAM-bio la TEN-sion por KA-lma, A-ho-ra",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "My heart can slow down",
+      "spanish": "Mi corazón puede ir más despacio",
+      "transliteration": "Mi ko-ra-ZON pue-de ir mas DES-pa-cio",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I soften my focus on outcomes",
+      "spanish": "Suavizo mi enfoque en los resultados",
+      "transliteration": "sua-VI-so mi en-FO-ke en los re-SUL-ta-dos",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I stop chasing, I breathe instead",
+      "spanish": "Dejo de perseguir, y respiro",
+      "transliteration": "de-jo de per-se-GUIR, y reS-pi-ro",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I let the moment hold me",
+      "spanish": "Dejo que el momento me sostenga",
+      "transliteration": "de-jo ke el MO-men-to me sos-TEN-ga",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I choose kindness for my mind",
+      "spanish": "Elijo amabilidad para mi mente",
+      "transliteration": "e-LI-jo a-ma-bi-li-DAD pa-ra mi MEN-te",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I unclog my thoughts, gently",
+      "spanish": "Despejo mi mente, con suavidad",
+      "transliteration": "des-PE-jo mi MEN-te, kon sua-VI-dad",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Hi, what’s your favorite local spot?",
+      "spanish": "Hola, ¿cuál es tu lugar local favorito?",
+      "transliteration": "OH-la, cual ES tu LAR local fa-vO-ri-to",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Hi! Are you in this neighborhood often?",
+      "spanish": "¡Hola! ¿Vienes por aquí a menudo?",
+      "transliteration": "OH-la, VYEN-es por ah-EE a MEN-do",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "That smile, are we meeting for the first time?",
+      "spanish": "Esa sonrisa, ¿nos conocemos de antes?",
+      "transliteration": "E-sa so-RRÍ-sa, nos co-noSE-mos de AN-tes",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Where can I find the best coffee here?",
+      "spanish": "¿Dónde puedo tomar el mejor café aquí?",
+      "transliteration": "DON-de pue-do to-mar el ME-jor KA-fe ah-Í",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I’m happy to be here, say hello!",
+      "spanish": "Me alegra estar aquí, ¡saluda!",
+      "transliteration": "me a-le-GRA es-TAR a-KÍ, sa-LO-da",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Do you know anyone friendly around here?",
+      "spanish": "¿Conoces a alguien amable por aquí?",
+      "transliteration": "co-NÓ-ses a al-GUIEN a-MA-ble por ah-Í",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I saw you here last week—hi!",
+      "spanish": "Te vi aquí la semana pasada, ¡hola!",
+      "transliteration": "te VÍ a-quí la se-MA-na pa-sa-DA, OH-la",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Which bus stop is closest to me?",
+      "spanish": "¿Cuál parada de autobús está más cerca de mí?",
+      "transliteration": "Kwal PAR-ah-da de ow-tow-BUHS estA MAS kyer-ka de mee?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Where can I buy a ticket?",
+      "spanish": "¿En qué lugar puedo comprar un billete?",
+      "transliteration": "En ke LOO-gar PWEH-do kom-prahr oon BIL-le-teh?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Is there a map of routes here?",
+      "spanish": "¿Hay un mapa de las rutas por aquí?",
+      "transliteration": "Ay oon MA-pa de las ROO-tas por a-kee?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Does this line stop at the airport?",
+      "spanish": "¿Esta línea se detiene en el aeropuerto?",
+      "transliteration": "ES-ta LEE-nee se de-TEE-neh en el ae-ro-PWEHR-toh?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "How do I get to the station?",
+      "spanish": "¿Cómo llego a la estación?",
+      "transliteration": "Koh-moh lleh-go ah lah es-TA-syohn?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Can I take a stroller on board?",
+      "spanish": "¿Puedo llevar el cochecito en el transporte?",
+      "transliteration": "PWEH-do LLE-var el koh-cheh-SEE-to en el trans-por-teh?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Is there a night bus for this route?",
+      "spanish": "¿Hay autobús nocturno para esta ruta?",
+      "transliteration": "Ay ow-tow-BUHS nok-TOOR-noh pa-ra ES-ta roo-ta?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I hear you, and I agree.",
+      "spanish": "Te escucho, y estoy de acuerdo.",
+      "transliteration": "Te ES-cu-cho, y es-toy de a-CUER-do.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "That sounds right to me, honestly.",
+      "spanish": "Eso me suena correcto, honestamente.",
+      "transliteration": "E-so me SUE-na COR-rec-to, o-nest-a-MEN-te.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "No, I’m not convinced about this.",
+      "spanish": "No, no me convence esto.",
+      "transliteration": "No, no me con-VEN-ce e-sto.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I respect it, even if I disagree.",
+      "spanish": "Lo respeto, aunque no esté de acuerdo.",
+      "transliteration": "Lo RES-pe-to, aun-que no es-té de a-CUER-do.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I’m leaning your way on this.",
+      "spanish": "Me inclino hacia tu opinión en esto.",
+      "transliteration": "Me in-CLI-no ha-CIA tu o-PI-nión en e-so.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Let’s agree to disagree for now.",
+      "spanish": "Dejemos esto en paz, por ahora.",
+      "transliteration": "De-je-mos eS-to en PAZ, por a-HO-ra.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I agree, and I can explain why.",
+      "spanish": "De acuerdo, y puedo explicarte por qué.",
+      "transliteration": "De a-CUER-do, y pue-do ex-pli-car-te por QUÉ.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I’ll take two pastries, please.",
+      "spanish": "Me llevo dos pasteles, por favor.",
+      "transliteration": "me LLE-vo dos PAS-te-les, por fa-VOR",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Do you have gluten free bread?",
+      "spanish": "¿Tienen pan sin gluten?",
+      "transliteration": "tie-nen pan sin GLU-ten",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Can I get my cappuccino mild?",
+      "spanish": "¿Me lo pone, por favor, en un capuchino suave?",
+      "transliteration": "me lo PO-ne, por fa-VOR, en un ca-PU-chí-no SU-a-ve",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Is there a place for chargers here?",
+      "spanish": "¿Hay un enchufe para cargar el teléfono aquí?",
+      "transliteration": "ay un en-CHU-fe pa-ra CAR-gar el te-le-FÓ-no a-KÍ",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "I’d like a small batch coffee.",
+      "spanish": "Quisiera un café de lote pequeño.",
+      "transliteration": "ki-SIE-ra un CAFÉ de LO-te PE-que-ño",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Do you bake croissants every morning?",
+      "spanish": "¿Hornean croissants todas las mañanas?",
+      "transliteration": "or-NE-an kros-SAN-tses TO-das las ma-ÑA-nas",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T23:19:57.661216"
+    },
+    {
+      "english": "Could I taste the jam before?",
+      "spanish": "¿Puedo probar la mermelada antes, por favor?",
+      "transliteration": "pue-do pro-bar la mer-me-LA-da AN-tes, por fa-VOR",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-04T23:19:57.661216"
     }
   ],
-  "last_updated": "2026-12-03T18:17:28.706298"
+  "last_updated": "2026-12-04T23:19:57.661216"
 }
