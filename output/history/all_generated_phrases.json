@@ -28815,7 +28815,399 @@
       "transliteration": "aLEjate con CARinO y cuiDA tu aTENcion.",
       "category": "Courage",
       "generated_at": "2026-12-05T22:45:05.422836"
+    },
+    {
+      "english": "I like talking to you, a lot.",
+      "spanish": "Me gusta hablar contigo, un montón.",
+      "transliteration": "Me GUSTA hablar CON-ti-go, un MON-ton",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Let me impress you this time.",
+      "spanish": "Déjame sorprenderte esta vez.",
+      "transliteration": "DE-ja-me sor-pren-DER-te es-ta VEZ",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "What was the best part today?",
+      "spanish": "¿Cuál fue la mejor parte de hoy?",
+      "transliteration": "CU-al fue la ME-jor PAR-te de hoy",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "I’m into your taste, honestly.",
+      "spanish": "Me encanta tu gusto, en serio.",
+      "transliteration": "me enCAN-ta tu GUS-to, en SE-rio",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Do you want something sweet later?",
+      "spanish": "¿Quieres algo dulce más tarde?",
+      "transliteration": "QUE-rés al-go DUL-ce mas TAR-de",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Hold my hand, just for a moment.",
+      "spanish": "Sujétame la mano, solo un momento.",
+      "transliteration": "SU-jé-ta-me la MA-no, SO-lo un MO-men-to",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "You feel safe to be around.",
+      "spanish": "Contigo me siento en calma.",
+      "transliteration": "con-TI-go me SIEN-to en CAL-ma",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Take one slow sip, be here.",
+      "spanish": "Da un sorbo despacio, quédate aquí.",
+      "transliteration": "Da un SOR-bo des-PACIO, qué-DATE a-quí.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Feel your feet again, right now.",
+      "spanish": "Siente tus pies otra vez, ahora.",
+      "transliteration": "SIEN-te tus PIES o-tra VEZ, A-ho-ra.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Notice the space between thoughts.",
+      "spanish": "Nota el espacio entre tus pensamientos.",
+      "transliteration": "NO-ta el ES-pa-cio EN-tre tus pen-SA-mien-tos.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Soften your gaze, then smile inside.",
+      "spanish": "Relaja la mirada y sonríe por dentro.",
+      "transliteration": "re-LA-ja la MA-ra-da y SON-ríe por DEN-tro.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Let your shoulders move, gently.",
+      "spanish": "Mueve los hombros, con suavidad.",
+      "transliteration": "MUE-ve los hom-BROS, con sua-vi-DAD.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Listen for a tiny detail nearby.",
+      "spanish": "Escucha un detalle pequeño a tu alrededor.",
+      "transliteration": "es-CU-cha un DE-talle PE-que-ño a tu al-re-de-DOR.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Name what you see, without judging.",
+      "spanish": "Di lo que ves, sin juzgar.",
+      "transliteration": "di lo que VES, sin JUZ-gar.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Go for form, then add weight",
+      "spanish": "Ve a por la forma y luego sube el peso",
+      "transliteration": "Ve a por la FOR-ma y LUE-go SUB-e el PES-o",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Train with a buddy, stay consistent",
+      "spanish": "Entrena con alguien, y mantén la constancia",
+      "transliteration": "EN-trae-na con al-GUI-en, y man-TEN la CONS-tan-cia",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Finish strong, don’t stop early",
+      "spanish": "Termina fuerte, no te detengas antes",
+      "transliteration": "TER-mi-na FUER-te, no te de-TEN-gas AN-tes",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Stand tall, move with control",
+      "spanish": "Mantén el pecho arriba, muévete con control",
+      "transliteration": "man-TÉN el PÉ-cho A-rri-ba, MUE-ve-te con con-TROL",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Choose the right shoes today",
+      "spanish": "Elige los zapatos correctos, hoy",
+      "transliteration": "e-LI-ge los za-pa-TOS co-RREC-tos, HOY",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "A short sprint wakes you up",
+      "spanish": "Un sprint corto te activa rápido",
+      "transliteration": "un SPRINT cor-to te ac-TI-va RÁ-pi-do",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Do mobility after, not before",
+      "spanish": "Haz movilidad después, no antes",
+      "transliteration": "aZ mo-BI-li-DAD des-PUÉS, no AN-tes",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Ask: what is worth my energy?",
+      "spanish": "Pregúntate, ¿qué vale mi energía?",
+      "transliteration": "Pre-gún-ta-te, KÉ va-le mi EN-er-gÍ-a?",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Before judging, get curious first.",
+      "spanish": "Antes de juzgar, sé curioso primero.",
+      "transliteration": "An-tes de huZgar, sé KU-ri-o-so pri-ME-ro.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Choose peace, then choose actions.",
+      "spanish": "Elige la paz, y luego actúa.",
+      "transliteration": "E-LI-ge la PAZ, y lue-go ak-TÚ-a.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "My yes is for what matters.",
+      "spanish": "Mi sí es para lo que importa.",
+      "transliteration": "Mi sÍ es pa-ra lo que IM-por-ta.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Say no gently, mean it fully.",
+      "spanish": "Di no con calma, y con verdad.",
+      "transliteration": "DÍ no con KA-ma, y con VE-rdad.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "I learn fastest when I rest.",
+      "spanish": "Aprendo más cuando descanso de verdad.",
+      "transliteration": "A-PREN-do MÁS cuan-do des-KAN-so de VER-dad.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Let reality correct your story.",
+      "spanish": "Deja que la realidad ajuste tu historia.",
+      "transliteration": "De-ja que la re-A-LI-dad a-JUS-te tu HIS-to-ria.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "I need a focused desk today.",
+      "spanish": "Necesito un escritorio tranquilo hoy.",
+      "transliteration": "ne-se-si-to un es-CRI-to-rio TRÁn-ki-lo OH-y",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Can we clarify the main objective?",
+      "spanish": "Podemos aclarar el objetivo principal?",
+      "transliteration": "po-de-mos a-cLa-RAR el o-BJE-ti-vo prin-ci-PAL",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "I’ll review this before the meeting.",
+      "spanish": "Lo reviso antes de la reunión.",
+      "transliteration": "lo re-vi-so AN-tes de la re-u-NIÓN",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Let’s reduce back-and-forth emails.",
+      "spanish": "Reduzcamos los correos de ida y vuelta.",
+      "transliteration": "re-DU-zca-mos los co-RRE-os de i-da i vUEL-ta",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Please send the file in PDF.",
+      "spanish": "Envíame el archivo en PDF, por favor.",
+      "transliteration": "en-VÍ-a-me el AR-chi-vo en pe-e-dÉ PEOR-FA-VOR",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "I’m locked in, can we reschedule?",
+      "spanish": "Estoy concentrado, podemos reprogramarlo?",
+      "transliteration": "es-toy con-cen-TRA-do, po-de-mos re-pro-gramAR-lo",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "What’s the deadline we’re working toward?",
+      "spanish": "Cuál es la fecha límite que tenemos?",
+      "transliteration": "CUÁL es la FE-cha LÍ-mi-te que te-ne-MOS",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "I drink water before anything else",
+      "spanish": "Bebo agua antes de cualquier cosa.",
+      "transliteration": "BeBo AGuA ANtes de CUALquieR coSA.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "I write my top three tasks",
+      "spanish": "Anoto mis tres tareas principales.",
+      "transliteration": "ANoTo mis TRES taREas prinCIPAles.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "I take my meds with breakfast",
+      "spanish": "Me tomo la medicación con el desayuno.",
+      "transliteration": "Me TOmo la meDICAcion con el desAYuNO.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "I do ten minutes of planning",
+      "spanish": "Hago diez minutos de planificación.",
+      "transliteration": "HAgo DIEZ miNutos de plaNIFICAcion.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "I make the coffee while I wake up",
+      "spanish": "Preparo el café mientras me despierto.",
+      "transliteration": "prePARo el caFE mienTras me desPIERto.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "I check my inbox, no doomscrolling",
+      "spanish": "Reviso el correo, sin perderme en todo.",
+      "transliteration": "reVIso el COrrEO, SIN perDERme en TOdo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "I step outside for fresh air",
+      "spanish": "Salgo un momento para tomar aire fresco.",
+      "transliteration": "saLgo un MOmenTo paRA toMAR aiRe FRESco.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Is there a loyalty discount for me?",
+      "spanish": "¿Tienen descuento por fidelidad para mí?",
+      "transliteration": "TeNIENEN desCUENto por fiDELiDAD paRA MI?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Can I use a gift card here?",
+      "spanish": "¿Puedo pagar con tarjeta regalo?",
+      "transliteration": "PUEdo paGAR con TARjeta reGAlo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "What’s the return period, exactly?",
+      "spanish": "¿Cuál es el plazo de devolución, exactamente?",
+      "transliteration": "CUÁl es el PLAzo de devoLUCIÓN, eXACtaMENte?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Is delivery included, or extra?",
+      "spanish": "¿La entrega está incluida, o es extra?",
+      "transliteration": "La enTReGA esTA INcluiDA, o es EKStra?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Can I see the item up close?",
+      "spanish": "¿Me dejas ver el producto de cerca?",
+      "transliteration": "Me deJAS VER el PROduCto de SERca?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Does this price include installation services?",
+      "spanish": "¿Este precio incluye servicios de instalación?",
+      "transliteration": "ESte PREcio inCLUye SERviCIOS de insTAlaCIÓN?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Is the sale limited-time or ongoing?",
+      "spanish": "¿La oferta es solo por tiempo limitado?",
+      "transliteration": "La OferTA es SOlo por TIEMpo liMItaDO?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "I hear you, let’s breathe first.",
+      "spanish": "Te entiendo, respiremos primero.",
+      "transliteration": "Te EN-tien-do, res-pi-re-mos PRIM-e-ro.",
+      "category": "Patience",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Let’s not rush that message.",
+      "spanish": "No mandes ese mensaje con prisa.",
+      "transliteration": "No MAN-des e-se men-SA-je con PRI-sa.",
+      "category": "Patience",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Take your time, I’m listening.",
+      "spanish": "Tómate tu tiempo, te estoy escuchando.",
+      "transliteration": "To-MA-te tu TIEM-po, te es-TOY es-CUCHAN-do.",
+      "category": "Patience",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Calmly, we can revisit this tomorrow.",
+      "spanish": "Con calma, lo revisamos mañana.",
+      "transliteration": "Con CAL-ma, lo re-VI-sa-mos ma-ÑA-na.",
+      "category": "Patience",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Give it time, it will level out.",
+      "spanish": "Dale tiempo, se va a equilibrar.",
+      "transliteration": "DA-le TIEM-po, se va a e-qui-LI-brar.",
+      "category": "Patience",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Slow your thoughts, then speak.",
+      "spanish": "Baja el ritmo de tus pensamientos, luego habla.",
+      "transliteration": "BA-ja el RIT-mo de tus pen-SA-MIEN-tos, LUE-go ha-BLA.",
+      "category": "Patience",
+      "generated_at": "2026-12-06T22:49:59.156897"
+    },
+    {
+      "english": "Pause, and let’s choose calmly.",
+      "spanish": "Haz una pausa, y elijamos con calma.",
+      "transliteration": "A-ZA una PAU-sa, y e-LI-ja-mos con CAL-ma.",
+      "category": "Patience",
+      "generated_at": "2026-12-06T22:49:59.156897"
     }
   ],
-  "last_updated": "2026-12-05T22:45:05.422836"
+  "last_updated": "2026-12-06T22:49:59.156897"
 }
