@@ -903,7 +903,39 @@
     {
       "category": "Weather & Small Talk",
       "date": "2026-12-08"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-09"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-09"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-09"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-09"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-09"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-09"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-09"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-09"
     }
   ],
-  "last_updated": "2026-12-08T05:07:26.739637"
+  "last_updated": "2026-12-09T01:55:44.625223"
 }
