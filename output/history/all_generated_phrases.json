@@ -30383,7 +30383,399 @@
       "transliteration": "Ha-blo cla-ro, y de-jo que cai-ga.",
       "category": "Confidence",
       "generated_at": "2026-12-10T06:19:26.007210"
+    },
+    {
+      "english": "I write one sentence, then keep going.",
+      "spanish": "Escribo una frase y sigo.",
+      "transliteration": "EScrIbo una FRAse y SIgo.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I change the medium, same idea.",
+      "spanish": "Cambio el medio, misma idea.",
+      "transliteration": "CAMbio el ME-dio, MIS-ma i-DE-a.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I turn doubts into prompts, right now.",
+      "spanish": "Convierto mis dudas en preguntas, ya.",
+      "transliteration": "con-VIER-to mis DU-das en pre-GUN-tas, YA.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I give it a title before details.",
+      "spanish": "Le pongo un título antes de los detalles.",
+      "transliteration": "le PON-go un TÍ-tu-lo AN-tes de los de-TAlles.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I steal structure from something I love.",
+      "spanish": "Tomo la estructura de algo que amo.",
+      "transliteration": "TO-mo la ES-truc-tu-ra de AL-go que a-MO.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I ask, what if it has friction?",
+      "spanish": "Me pregunto, ¿y si tuviera fricción?",
+      "transliteration": "me pre-GUN-to, ¿y si TUVie-ra fric-CIÓN?",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I make a rough collage for direction.",
+      "spanish": "Hago un collage rápido para guiarme.",
+      "transliteration": "ha-GO un co-LA-jE rá-pI-do pa-ra GUiar-me.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "How do I reach this hotel?",
+      "spanish": "¿Cómo llego a este hotel?",
+      "transliteration": "COMO llego a este HOTEL?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Is there a parking lot nearby?",
+      "spanish": "¿Hay un estacionamiento cerca?",
+      "transliteration": "HAY un estacionamiento CERCA?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Where’s the nearest entrance to the park?",
+      "spanish": "¿Dónde está la entrada más cercana al parque?",
+      "transliteration": "DONDE esta la ENTRADA mas CERCA al PARque?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Can I get there by tram?",
+      "spanish": "¿Puedo ir en tranvía?",
+      "transliteration": "PUEdo ir en TRANvia?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Which way is the bus stop for line 7?",
+      "spanish": "¿En qué dirección queda la parada del autobús de la línea 7?",
+      "transliteration": "EN ke diRECCION queda la PArada del auTObus de la LInea SIETE?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "What landmark is that, exactly?",
+      "spanish": "¿Qué punto de referencia es ese?",
+      "transliteration": "KE punto de referencia ES ese?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Is it safe to walk there at night?",
+      "spanish": "¿Es seguro ir a pie allí de noche?",
+      "transliteration": "ES seGUro ir a PIE aLLI de NOche?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I soften my shoulders, then choose.",
+      "spanish": "Afl ojo mis hombros y luego elijo.",
+      "transliteration": "AFLO jo MIS HOMBROS Y LUEGO elijo.",
+      "category": "Balance",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I come back to the present, softly.",
+      "spanish": "Vuelvo al presente, con calma.",
+      "transliteration": "VUELvo al PRE SEN te, con CAL ma.",
+      "category": "Balance",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I give my mind a fair break.",
+      "spanish": "Le doy a mi mente un descanso justo.",
+      "transliteration": "LE DOY a mi MEN te un DES CAN so JUS to.",
+      "category": "Balance",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I rest before I feel stuck.",
+      "spanish": "Descanso antes de sentirme atascado.",
+      "transliteration": "DES CAN so AN tes de SEN tir me a TAS ca do.",
+      "category": "Balance",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I balance effort with ease, right now.",
+      "spanish": "Equilibro esfuerzo con facilidad, ahora mismo.",
+      "transliteration": "EQUI LI BRO ES FUER zo CON FA CI LI dad, Aho ra MISM o.",
+      "category": "Balance",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I breathe out longer than I breathe in.",
+      "spanish": "Exhalo más largo de lo que inhalo.",
+      "transliteration": "EX ha lo MAS lar go de lo QUE IN ha lo.",
+      "category": "Balance",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I check my stress level, then act.",
+      "spanish": "Reviso mi nivel de estrés y actúo.",
+      "transliteration": "RE vi so mi NI vel de ES treS y ACTUO.",
+      "category": "Balance",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Hello, are you new to the group?",
+      "spanish": "Hola, ¿eres nuevo en el grupo?",
+      "transliteration": "OH-la, ehs NWE-vo en el GRU-po?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Hi, I’m from out of town.",
+      "spanish": "Hola, vengo de fuera de la ciudad.",
+      "transliteration": "OH-la, VENG-go de FWWE-ra de la thiu-DAD.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "What do you like to do here?",
+      "spanish": "¿Qué te gusta hacer por aquí?",
+      "transliteration": "keh teh GUS-ta a-ser por A-kee?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Do you come here often, by chance?",
+      "spanish": "¿Vienes por aquí a menudo?",
+      "transliteration": "BYE-nes por a-KEE a MEN-do?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I’m curious, what brings you today?",
+      "spanish": "Tengo curiosidad, ¿qué te trae por aquí hoy?",
+      "transliteration": "TEHN-go kyoo-ryo-SID-ad, keh teh TRYE poR a-KEE oy?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Do you have any local tips for me?",
+      "spanish": "¿Me das algún consejo local?",
+      "transliteration": "me DAs al-goon kohn-SE- ho LO-kal?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I hope you’re enjoying the vibe.",
+      "spanish": "Espero que estés disfrutando el ambiente.",
+      "transliteration": "ehs-PER-o keh es-TES dis-FROO-tan-do el am-BYE- nte.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I ground myself, feet on the floor",
+      "spanish": "Me centro, con los pies en el suelo",
+      "transliteration": "Me cenTRO, con los PIES en el SUe lo",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I listen to my body, slowly",
+      "spanish": "Escucho a mi cuerpo, despacio",
+      "transliteration": "es CU cho a mi CU er po, DES pa cio",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I stop arguing with this moment",
+      "spanish": "Dejo de discutir con este momento",
+      "transliteration": "de jo de dis cu tir con es te MO men to",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Let my mind be spacious",
+      "spanish": "Que mi mente sea espaciosa",
+      "transliteration": "Que mi MEN te sea es PA cio sa",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I warm up my inner voice",
+      "spanish": "Caliento mi voz interior",
+      "transliteration": "ca LIen to mi voz in TE rior",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I soften, like dropping heavy keys",
+      "spanish": "Suelto peso, como dejando caer las llaves",
+      "transliteration": "SUEL to pe SO, co mo de jan do ca er las Lla ves",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I choose one next kind step",
+      "spanish": "Elijo un paso amable, el siguiente",
+      "transliteration": "e LI jo un PA so a MA ble, el SI guien te",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I notice small wins all day.",
+      "spanish": "Notó mis pequeñas victorias todo el día.",
+      "transliteration": "NO-to mis pe-que-ñas VIC-to-rias to-do el DÍ-a",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "My body feels safe right now.",
+      "spanish": "Mi cuerpo se siente seguro ahora.",
+      "transliteration": "Mi CUER-po se SIEn-te SE-gu-ro A-ho-ra",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I drink water, and I feel better.",
+      "spanish": "Tomo agua, y me siento mejor.",
+      "transliteration": "TO-mo a-GUA, y me SIEN-to ME-jor",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I text one person I miss.",
+      "spanish": "Le escribo a alguien que extraño.",
+      "transliteration": "le ES-cri-bo a al-guien que ex-tra-ÑO",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I clean one thing, slowly and proud.",
+      "spanish": "Limpio una cosa, despacio y orgullosa.",
+      "transliteration": "LIM-pio u-na CO-sa, des-pa-CIO y or-gu-yo-sa",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I choose music that matches me.",
+      "spanish": "Elijo una música que me acompaña.",
+      "transliteration": "e-LI-jo u-na MÚ-si-ca que me a-com-PÁ-ña",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I say no, and my peace stays.",
+      "spanish": "Digo que no, y mi paz se mantiene.",
+      "transliteration": "DÍ-go que NO, y mi PAZ se man-TIE-ne",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Can I pay in cash here?",
+      "spanish": "¿Puedo pagar en efectivo aquí?",
+      "transliteration": "Puedo pagar en EFECTIVO aqui?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Do you offer fee-free checking?",
+      "spanish": "¿Ofrecen cuenta sin comisiones?",
+      "transliteration": "Ofrecen CUENTA sin COMISIONES?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I want to deposit a check today.",
+      "spanish": "Quiero ingresar un cheque hoy.",
+      "transliteration": "Quiero INGRESAR un CHEQUE hoy.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Can I make a cash transfer?",
+      "spanish": "¿Puedo hacer una transferencia en efectivo?",
+      "transliteration": "Puedo HACER una TRANSFERENCIA en EFECTIVO?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "How do I add money to my account?",
+      "spanish": "¿Cómo cargo dinero a mi cuenta?",
+      "transliteration": "Como CARGO dinero a mi CUENTA?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "What documents do you need for opening an account?",
+      "spanish": "¿Qué documentos necesitas para abrir una cuenta?",
+      "transliteration": "Que DOCUMENTOS necesitas para ABRIR una CUENTA?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "I forgot my online banking password.",
+      "spanish": "Olvidé mi contraseña de banca online.",
+      "transliteration": "OLVIDE mi CONTraseña de banca ONline.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "How do I reach the airport fast?",
+      "spanish": "¿Cómo llego al aeropuerto más rápido?",
+      "transliteration": "Como LLEG o al aeroPUErto MAS raPIdo?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Is there a direct bus to Harborview?",
+      "spanish": "¿Hay un bus directo hasta Harborview?",
+      "transliteration": "Ay un BUS diRECto has ta HarBorVIEW?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Where is the metro entrance?",
+      "spanish": "¿Dónde está la entrada del metro?",
+      "transliteration": "DonDE ES ta la ENtra da del ME tro?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "What line goes to the station?",
+      "spanish": "¿Qué línea va a la estación?",
+      "transliteration": "Ke LÍnea va a la esTA cion?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Do I need a ticket for kids?",
+      "spanish": "¿Necesito boleto para los niños?",
+      "transliteration": "NEceSIto BOle to pa ra los NIÑos?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Is there a senior discount on rides?",
+      "spanish": "¿Hay descuento para personas mayores en el transporte?",
+      "transliteration": "Ay desCUENto pa ra per SO nas MAyo res en el transPOR te?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "How do I report a lost item?",
+      "spanish": "¿Dónde reporto un objeto perdido?",
+      "transliteration": "DonDE rePORto un OBxE to PER di do?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T08:08:02.184565"
     }
   ],
-  "last_updated": "2026-12-10T06:19:26.007210"
+  "last_updated": "2026-12-11T08:08:02.184565"
 }
