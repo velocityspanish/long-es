@@ -30775,7 +30775,399 @@
       "transliteration": "DonDE rePORto un OBxE to PER di do?",
       "category": "Public Transportation",
       "generated_at": "2026-12-11T08:08:02.184565"
+    },
+    {
+      "english": "Absolutely, that feels right for me.",
+      "spanish": "Sí, absolutamente, eso me parece perfecto.",
+      "transliteration": "Si, absolutamente, eso me parece PERFECTO.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "I agree, especially with your reasoning.",
+      "spanish": "Estoy de acuerdo, sobre todo con tu razonamiento.",
+      "transliteration": "Estoy de acuerdo, sobre todo con tu razonaMIENTO.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "I see it differently, but I get you.",
+      "spanish": "Yo lo veo distinto, pero te entiendo.",
+      "transliteration": "Yo lo veo DIStiNTO, pero te enTIENdo.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "That’s fair, let’s go with it.",
+      "spanish": "Eso es justo, sigamos con eso.",
+      "transliteration": "Eso es jusTO, sigaMOS con ESO.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Not really, I think we should pause.",
+      "spanish": "No tanto, creo que deberíamos hacer una pausa.",
+      "transliteration": "No tanTO, creo que deberíamos haCER una PAUSA.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "I’m on board, no stress about it.",
+      "spanish": "Estoy a bordo, no hay problema.",
+      "transliteration": "Estoy a BORdo, no hay PROblema.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "I disagree, and here’s my concern.",
+      "spanish": "No estoy de acuerdo, y esta es mi preocupación.",
+      "transliteration": "No estoy de aCUERdo, y esTA es mi preoCUPAción.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Can I get extra napkins, please?",
+      "spanish": "¿Me puede dar servilletas extra, por favor?",
+      "transliteration": "me PO-de dar ser-vi-ye-tas EX-tra, por FA-vor",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "What flavors are the muffins today?",
+      "spanish": "¿Qué sabores tienen los muffins hoy?",
+      "transliteration": "ke SA-bo-res tie-nen los MU-fins HOY",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Do you have any sugar-free options?",
+      "spanish": "¿Tienen opciones sin azúcar?",
+      "transliteration": "tie-nen OP-cio-nes SIN a-SU-kar",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "I’ll take the fresh loaf, please.",
+      "spanish": "Quisiera el pan de la casa, por favor.",
+      "transliteration": "ki-sye-ra el pan de la KA-sa, por FA-vor",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Is the bread still warm now?",
+      "spanish": "¿El pan está caliente todavía?",
+      "transliteration": "el pan ES-ta CA-lien-te to-da-VÍ-a",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "What comes with this breakfast plate?",
+      "spanish": "¿Qué incluye este plato de desayuno?",
+      "transliteration": "ke in-kLU-ye es-te pla-to de des-A-YU-no",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Can I pay at the counter?",
+      "spanish": "¿Puedo pagar en la caja?",
+      "transliteration": "pue-do pa-gar en la KA-xa",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Knock anyway, even if unsure.",
+      "spanish": "Llama igual, aunque no estés seguro.",
+      "transliteration": "ya LAMA iGuAL, aunKe NO esTÉS seGUro",
+      "category": "Courage",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Tell me the truth, please.",
+      "spanish": "Dime la verdad, por favor.",
+      "transliteration": "DI-me la VER-dad, por FA-vor",
+      "category": "Courage",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Stay present, don’t run from fear.",
+      "spanish": "Quédate aquí, no corras de tu miedo.",
+      "transliteration": "KEA-te aKÍ, no KOrras de tu MIE-do",
+      "category": "Courage",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Put your question out there now.",
+      "spanish": "Suelta tu pregunta ahora.",
+      "transliteration": "SUEL-ta tu preGUN-ta aHó-ra",
+      "category": "Courage",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Admit, I need time to think.",
+      "spanish": "Acepta que necesito un momento para pensar.",
+      "transliteration": "aEP-ta Ke neSE-si-to un MO-men-to pa-ra pen-SAR",
+      "category": "Courage",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Choose honesty over looking perfect.",
+      "spanish": "Elige la honestidad antes que la perfección.",
+      "transliteration": "eLI-he la ones-TI-DAD an-TES que la per-FEC-ción",
+      "category": "Courage",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Ask the question you keep avoiding.",
+      "spanish": "Pregunta lo que sigues evitando.",
+      "transliteration": "PREGUN-ta lo que si-GES eVI-tan-do",
+      "category": "Courage",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Where is the airport shuttle pickup?",
+      "spanish": "¿Dónde está la parada del shuttle del aeropuerto?",
+      "transliteration": "DOHN-deh ehs-TAH lah PAH-rah-dah del SHUH-tl del aeh-roh-POER-toh?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Can I buy an airport bus ticket?",
+      "spanish": "¿Puedo comprar un billete del bus al aeropuerto?",
+      "transliteration": "PWEH-doh KOM-prahr oon BEE-yeh-teh del boos al aeh-roh-POER-toh?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Is there a luggage storage service?",
+      "spanish": "¿Hay consigna para dejar el equipaje?",
+      "transliteration": "Y aY kon-SHEE-nah pah-rah deh-har el eh-kee-POH-heh?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "I need help with a lost item.",
+      "spanish": "Necesito ayuda por un objeto perdido.",
+      "transliteration": "neh-seh-SEE-toh a-YOO-dah por oon ohb-HE-toh pehr- DEE-doh.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Which way to customs is faster?",
+      "spanish": "¿Por dónde llego más rápido a aduanas?",
+      "transliteration": "por DOHN-deh YEH-go mahs RAH-pih-doh ah ah-dwa-NAHS?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Do I need to fill out forms?",
+      "spanish": "¿Tengo que completar formularios de aduanas?",
+      "transliteration": "TEN-go keh kom-play-tar foh-moo-LAH-ree-ohs deh ah-dwa-NAHS?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Where can I access power outlets?",
+      "spanish": "¿Dónde hay enchufes para cargar el móvil?",
+      "transliteration": "DOHN-deh ai en-CHOO-fes pah-rah KAR-gar el moh-BEEL?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Choose progress over perfection today",
+      "spanish": "Elige el progreso, no la perfección, hoy.",
+      "transliteration": "eLIGE el PROGre-so, no la per-fec-CIÓN, HOY",
+      "category": "Success",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Momentum beats motivation, every time",
+      "spanish": "La inercia gana a la motivación, siempre.",
+      "transliteration": "la i-NER-cia ga-NA a la mo-ti-va-CIÓN, SIEM-pre",
+      "category": "Success",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Put your energy where it works",
+      "spanish": "Pon tu energía donde realmente funciona.",
+      "transliteration": "pon tu e-NER-gia DON-de re-al-MEN-te FUN-cio-na",
+      "category": "Success",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Take the shot, then adjust",
+      "spanish": "Da el paso, y luego ajustas.",
+      "transliteration": "DA el pa-so, y LUE-go a-JUS-tas",
+      "category": "Success",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Make it measurable, then start",
+      "spanish": "Hazlo medible, y empieza ahora.",
+      "transliteration": "A-ce-lo me-DI-ble, y EM-pie-za A-ho-ra",
+      "category": "Success",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Ask for clarity, not assumptions",
+      "spanish": "Pide claridad, no asumas por tu cuenta.",
+      "transliteration": "PI-de cla-RI-dad, no a-SU-mas por tu CUEN-ta",
+      "category": "Success",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Your habits are your real plan",
+      "spanish": "Tus hábitos son tu plan de verdad.",
+      "transliteration": "tus HÁ-bi-tos son tu plan de ver-DAD",
+      "category": "Success",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Thanks for being my safe place",
+      "spanish": "Gracias por ser mi lugar seguro",
+      "transliteration": "GRA-ci-as por SER mi LU-gar SE-gu-ro",
+      "category": "Friendship",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "You always find the bright side",
+      "spanish": "Siempre encuentras el lado brillante",
+      "transliteration": "SiEM-pre en-CUEN-tas el la-do bri-LLAN-te",
+      "category": "Friendship",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "I feel understood with you",
+      "spanish": "Me siento comprendido contigo",
+      "transliteration": "Me SIEN-to com-pren-DI-do CON-ti-go",
+      "category": "Friendship",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "We celebrate your joy, too",
+      "spanish": "Celebramos tu alegría también",
+      "transliteration": "Ce-le-BRA-mos tu a-le-GRI-a TAM-bién",
+      "category": "Friendship",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "When you laugh, I relax",
+      "spanish": "Cuando te ríes, yo me relajo",
+      "transliteration": "CUAN-do te RÍ-es, yo me re-LA-jo",
+      "category": "Friendship",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Let’s check in between chaos",
+      "spanish": "Hagamos una pausa para vernos",
+      "transliteration": "a-ga-MOS u-na PAU-sa pa-ra veR-noS",
+      "category": "Friendship",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "You make me brave enough",
+      "spanish": "Me das el valor que necesito",
+      "transliteration": "me daS el VA-lor KE ne-ce-si-to",
+      "category": "Friendship",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "I’m hopeful, even when it’s messy.",
+      "spanish": "Estoy esperanzado, incluso cuando todo es un lío.",
+      "transliteration": "ehs-TOY es-peh-ran-sa-do, in-KLU-so KAN-do to-DO es un LIO",
+      "category": "Hope",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "I text first, hope follows.",
+      "spanish": "Mando el mensaje primero, y la esperanza sigue.",
+      "transliteration": "MAN-do el men-SA-he PRIM-er-o, y la es-peh-ran-sa SI-guE",
+      "category": "Hope",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Today, I let hope lead.",
+      "spanish": "Hoy dejo que la esperanza me guíe.",
+      "transliteration": "OY deh-SO que la es-peh-ran-sa me GUiE",
+      "category": "Hope",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "I breathe, then I choose hope.",
+      "spanish": "Respiro, y luego elijo la esperanza.",
+      "transliteration": "reh-SPI-ro, y LUE-go eh-Li-jo la es-peh-ran-sa",
+      "category": "Hope",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "I forgive myself, and hope stays.",
+      "spanish": "Me perdono, y la esperanza se queda.",
+      "transliteration": "me per-DO-no, y la es-peh-ran-sa se KE-da",
+      "category": "Hope",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "I see one way forward.",
+      "spanish": "Veo un camino hacia adelante, aunque sea pequeño.",
+      "transliteration": "BEO un KA-mi-no a-SIA a-de-LAN-te, AUN-que sea PE-que-ño",
+      "category": "Hope",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Hope turns my worries into steps.",
+      "spanish": "La esperanza convierte mis preocupaciones en pasos.",
+      "transliteration": "la es-peh-ran-sa kon-VYER-te mis pre-o-ku-PA-sio-nes en PA-sos",
+      "category": "Hope",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Can I order now?",
+      "spanish": "¿Puedo pedir ahora, por favor?",
+      "transliteration": "PUE-do PE-dir A-ho-ra, por fa-VOR.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "I’ll have the same as her.",
+      "spanish": "Yo tomaré lo mismo que ella.",
+      "transliteration": "Yo to-MA-ré lo MIS-mo que E-lla.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Do you have unsweetened tea?",
+      "spanish": "¿Tienen té sin azúcar?",
+      "transliteration": "TIE-nen té sin A-ZÚ-car.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Can I get it with no dairy?",
+      "spanish": "¿Me lo pueden hacer sin lácteos?",
+      "transliteration": "Me lo pue-den ha-CER sin LÁC-teos.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Is there a menu in English?",
+      "spanish": "¿Hay un menú en inglés?",
+      "transliteration": "AY un ME-nú en ING-lés.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "How spicy is that, really?",
+      "spanish": "¿Qué tan picoso es eso?",
+      "transliteration": "KE tan PI-co-so es E-so.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T08:16:28.986643"
+    },
+    {
+      "english": "Do you have fresh fruit today?",
+      "spanish": "¿Tienen fruta fresca hoy?",
+      "transliteration": "TIE-nen FRU-ta FRES-ca HOY.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T08:16:28.986643"
     }
   ],
-  "last_updated": "2026-12-11T08:08:02.184565"
+  "last_updated": "2026-12-12T08:16:28.986643"
 }
