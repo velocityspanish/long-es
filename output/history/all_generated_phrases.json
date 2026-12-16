@@ -32735,7 +32735,399 @@
       "transliteration": "teNEmos que rePOner la DESpenSA",
       "category": "Family & Home",
       "generated_at": "2026-12-16T07:45:14.793728"
+    },
+    {
+      "english": "You made that feel easy, thank you.",
+      "spanish": "Hiciste que todo se sintiera fácil, gracias.",
+      "transliteration": "isiste ke todo se sintiera FACIL, GRACIAS",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I really needed your kindness today.",
+      "spanish": "De verdad necesitaba tu bondad hoy.",
+      "transliteration": "De verDAD neceSITaba tu BONdad HOY",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Thanks for being so gentle with me.",
+      "spanish": "Gracias por ser tan amable y paciente conmigo.",
+      "transliteration": "GRASias por ser tan aMAble y PAciente CONmigo",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "That small check-in meant a lot.",
+      "spanish": "Ese pequeño mensaje de apoyo significó mucho.",
+      "transliteration": "eSE peKEño menSAxe de aPoyo sigNIFicó MUCHO",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "You listened without judgment, I felt safe.",
+      "spanish": "Escuchaste sin juzgarme, me sentí a salvo.",
+      "transliteration": "esKUShaste sin xuzGARme, me senTI a SA lvo",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I appreciate you noticing the details.",
+      "spanish": "Te agradezco que prestaras atención a los detalles.",
+      "transliteration": "te aGRAdezko ke presTARas aTENcion a los deTAlles",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Thank you for giving me space.",
+      "spanish": "Gracias por darme espacio.",
+      "transliteration": "GRACIAS por darme ESpa cio",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "What if we go at sunset?",
+      "spanish": "¿Y si vamos al atardecer?",
+      "transliteration": "¿Y si vamos al aTARdecer?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Let’s scout a place before committing.",
+      "spanish": "Vayamos a mirar el lugar antes de decidir.",
+      "transliteration": "VAYamos a miRAR el luGAR anTes de deCIdir.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I’m thinking dinner at 8, ok?",
+      "spanish": "Pienso en cenar a las ocho, ¿te parece?",
+      "transliteration": "PIENso en ceNAR a las OCHO, te paREce?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "We should plan something indoors.",
+      "spanish": "Podemos hacer un plan para quedarnos en casa.",
+      "transliteration": "poDEmos haCER un plan paRa queDARnos en caSA.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Can we lock in a date today?",
+      "spanish": "¿Podemos fijar la fecha hoy?",
+      "transliteration": "poDEmos FIjar la FEcha OY?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I’ll bring snacks, you bring drinks.",
+      "spanish": "Yo traigo algo de comer, tú traes las bebidas.",
+      "transliteration": "YO traIgo alGO de coMER, tú traES las BEbiDas.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Let’s meet, then decide where to go.",
+      "spanish": "Quedamos y ya decidimos a dónde ir.",
+      "transliteration": "queDAmos y ya deCIdimos a dónDE ir.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I pause, feel my center first.",
+      "spanish": "Hago una pausa, siento mi centro primero.",
+      "transliteration": "AGO una PAU-sa, SIE-nto mi CEN-tro PRI-me-ro.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I slow my breath, soften the moment.",
+      "spanish": "Lentifico mi respiración, suavizo el momento.",
+      "transliteration": "LEN-ti-fi-co mi res-pi-RA-ción, SU-a-vi-zo el MO-men-to.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I balance yes with a clear no.",
+      "spanish": "Compagino el sí con un no claro.",
+      "transliteration": "COM-pa-gI-no el SI con un NO cla-ro.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I choose one priority, then rest.",
+      "spanish": "Elijo una prioridad y luego descanso.",
+      "transliteration": "E-lI-jo u-na prio-ri-DAD y LUE-go desCAN-so.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Work waits, my body comes first.",
+      "spanish": "El trabajo espera, mi cuerpo va primero.",
+      "transliteration": "El tra-ba-jo ES-pe-ra, mi CUER-po va PRI-me-ro.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I listen to both sides of me.",
+      "spanish": "Escucho los dos lados de mí.",
+      "transliteration": "es-CU-cho los DOS LA-dos de MI.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I reset with water and a stretch.",
+      "spanish": "Me reacomodo con agua y un estiramiento.",
+      "transliteration": "me re-a-co-mo-DO con a-GUA y un es-ti-ra-MIEN-to.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I give myself permission to try",
+      "spanish": "Me doy permiso para intentarlo",
+      "transliteration": "Me doy PERMISo para INtentarlo",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I ask, what if it fails fast?",
+      "spanish": "Me pregunto, y si falla rápido",
+      "transliteration": "Me pregunTO, y si FAlla RÁpiDO",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I trade perfection for momentum",
+      "spanish": "Cambio la perfección por el impulso",
+      "transliteration": "CAMbio la perFEKción por el IMpulso",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I steal inspiration from ordinary moments",
+      "spanish": "Robo inspiración de momentos cotidianos",
+      "transliteration": "RObo insPIRAción de MOmentos coTIaNOS",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I set a timer and play hard",
+      "spanish": "Pongo un temporizador y juego en serio",
+      "transliteration": "POngo un temPOriZADor y JUEgo en SErio",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I change the order, see what pops",
+      "spanish": "Cambio el orden, y que aparezca otra cosa",
+      "transliteration": "CAMbio el ORden, y que aPArezca OtrA coSA",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I describe it like a movie scene",
+      "spanish": "Lo describo como si fuera una escena",
+      "transliteration": "Lo desCRIBo coMO si fueRA uNA ESceNA",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Today feels lighter, I don’t chase",
+      "spanish": "Hoy me siento más ligero, no persigo",
+      "transliteration": "oy ME sien-to MAS LIG-e-ro, no PER-si-go",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I smile first, and everything follows",
+      "spanish": "Sonrío primero, y todo sigue",
+      "transliteration": "sor-REE-o PRI-me-ro, y TODO SI-gue",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "My shoulders drop when I breathe",
+      "spanish": "Me relajo cuando respiro",
+      "transliteration": "me re-LA-jo CUAN-do re-SPI-ro",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I do one small thing for me",
+      "spanish": "Hago una cosa pequeña para mí",
+      "transliteration": "a-go una CO-sa PE-que-ña pa-ra MI",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I let music carry my mood",
+      "spanish": "Dejo que la música lleve mi ánimo",
+      "transliteration": "de-JO que la MU-si-ca LLE-ve mi A-ni-mo",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "A honest text makes me happier",
+      "spanish": "Un mensaje sincero me hace más feliz",
+      "transliteration": "un men-sa-je SIN-ce-ro me a-ce MAS fe-LIZ",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I notice birds, and I soften",
+      "spanish": "Veo los pájaros y me ablando",
+      "transliteration": "Veo los pa-JA-ros y me a-BLAN-do",
+      "category": "Happiness",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Can I add money at a teller?",
+      "spanish": "¿Puedo ingresar dinero en ventanilla?",
+      "transliteration": "PueDO INgreSAR DINero en venTAniLLa?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Where do I download my statements?",
+      "spanish": "¿Dónde puedo descargar mis extractos?",
+      "transliteration": "Don de PUEdo desCARgar mis exTRACtos?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "How do I change my address?",
+      "spanish": "¿Cómo puedo cambiar mi dirección?",
+      "transliteration": "CoMO PUEdo camBIAR mi diREcCión?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I need a temporary card for travel.",
+      "spanish": "Necesito una tarjeta temporal para viajar.",
+      "transliteration": "NEceSIto uNA TARjeTA temPOral paRa VIAjar.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Can you block my card for online use?",
+      "spanish": "¿Pueden bloquear mi tarjeta para compras en línea?",
+      "transliteration": "PueDEN bloQUEar mi TARjeTA paRA COMpras en LÍnea?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "What is your card security code?",
+      "spanish": "¿Cuál es el código de seguridad de mi tarjeta?",
+      "transliteration": "CUal es el cóDIgo de seGUriDAD de mi TARjeTA?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I got a fraud alert, what now?",
+      "spanish": "Recibí una alerta de fraude, ¿qué hago ahora?",
+      "transliteration": "reCIbí uNA aLerTA de FRAude, que HAgo AhoRA?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I check in with myself, now",
+      "spanish": "Me reviso conmigo ahora, con cuidado.",
+      "transliteration": "Me reVI-so conMI-go A-ho-ra, con KUI-da-do.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "My nervous system can rest",
+      "spanish": "Mi sistema nervioso puede descansar.",
+      "transliteration": "Mi SIS-te-ma ner-VIO-so pue-de des-CAN-sar.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I make space for calm",
+      "spanish": "Hago espacio para la calma.",
+      "transliteration": "HA-go ES-pa-cio pa-ra la CAL-ma.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I relax my face, gently",
+      "spanish": "Relajo mi cara, con suavidad.",
+      "transliteration": "Re-LA-jo mi KA-ra, con su-a-vi-DAD.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I slow down without forcing it",
+      "spanish": "Bajo la marcha, sin forzarlo.",
+      "transliteration": "BA-jo la MAR-cha, sin for-ZAR-lo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I let worry take a seat",
+      "spanish": "Dejo que la preocupación se siente.",
+      "transliteration": "De-JO que la pre-ocu-PA-sion se SIEN-te.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "I soften what I’m holding",
+      "spanish": "Suelto la tensión que guardo en mi cuerpo.",
+      "transliteration": "SUEL-to la ten-SION que GUAR-do en mi CUER-po.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Which bus is headed downtown?",
+      "spanish": "¿Qué autobús va hacia el centro?",
+      "transliteration": "KEH OW-toh-boos va ah-see-ah el SEN-tro",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Where is the tram stop?",
+      "spanish": "¿Dónde está la parada del tranvía?",
+      "transliteration": "DOHN-deh es-ta la PA-ra-da del tran-VEE-ah",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Is there Wi-Fi on board?",
+      "spanish": "¿Hay Wi-Fi en el transporte?",
+      "transliteration": "AI AI-fee en el trans-POR-teh",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "How do I buy a rechargeable card?",
+      "spanish": "¿Cómo compro una tarjeta recargable?",
+      "transliteration": "KOH-moh kom-proo oo-na TAR-he-ta reh-car-GA-ble",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Can I pay with cash, please?",
+      "spanish": "¿Puedo pagar en efectivo, por favor?",
+      "transliteration": "PWEH-doh pa-GAR en eh-FEK-tiv oh por FAH-bor",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Do you accept contactless phones too?",
+      "spanish": "¿También aceptan teléfonos sin contacto?",
+      "transliteration": "TAM-been ah-sep-tan TE-le-fonos seen kon-TAK-toh",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Does the metro run on Sundays?",
+      "spanish": "¿El metro funciona los domingos?",
+      "transliteration": "el ME-troh fun-SYOH-nah los DOH-meen-gos",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T23:07:55.053438"
     }
   ],
-  "last_updated": "2026-12-16T07:45:14.793728"
+  "last_updated": "2026-12-16T23:07:55.053438"
 }
