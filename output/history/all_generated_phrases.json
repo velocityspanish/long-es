@@ -33127,7 +33127,399 @@
       "transliteration": "el ME-troh fun-SYOH-nah los DOH-meen-gos",
       "category": "Public Transportation",
       "generated_at": "2026-12-16T23:07:55.053438"
+    },
+    {
+      "english": "Is there a metro station nearby?",
+      "spanish": "Hay alguna estación de metro cerca?",
+      "transliteration": "hay alGUNA esTAcion de METro cerCA",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "How do I get to the bus terminal?",
+      "spanish": "¿Cómo llego a la terminal de autobuses?",
+      "transliteration": "como LLEgo a la TERminal de auTObuSES",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Can you help me find a pharmacy?",
+      "spanish": "¿Me puedes ayudar a encontrar una farmacia?",
+      "transliteration": "me pueDES auDIar a enCONtrar uNA farMAcia",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "How long is the ride by taxi?",
+      "spanish": "¿Cuánto tarda en taxi?",
+      "transliteration": "cuANto TARda en TAxi",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Do I go straight or turn?",
+      "spanish": "¿Sigo todo recto o giro?",
+      "transliteration": "SIgo TOdo RECto o GIro",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Is there a well-lit street nearby?",
+      "spanish": "Hay alguna calle bien iluminada por aquí?",
+      "transliteration": "ay alGuna CALE biEN ilumiNAda por aQUI",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Where can I buy a tram ticket?",
+      "spanish": "¿Dónde compro un billete para el tranvía?",
+      "transliteration": "DONde comPRO un biLLEte paRA el tranVIA",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Hi, I’m really glad you’re here.",
+      "spanish": "Hola, me alegra mucho que estés aquí.",
+      "transliteration": "OH-la, me a-LEY-a MU-cho que ES-tes a-KI",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Hi! How's your day going so far?",
+      "spanish": "Hola, ¿cómo va tu día hasta ahora?",
+      "transliteration": "OH-la, COMO va tu DI-a HAS-ta aHO-ra",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Do you have plans after this?",
+      "spanish": "¿Tienes planes después de esto?",
+      "transliteration": "tie-nes PLA-nes des-PUES de ES-to",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "What brought you out tonight, exactly?",
+      "spanish": "¿Qué te trajo aquí esta noche, en concreto?",
+      "transliteration": "ke te TRAY-o a-KI es-ta NO-che, en CON-kre-to",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Are you enjoying the music here?",
+      "spanish": "¿Te está gustando la música aquí?",
+      "transliteration": "te ES-ta gus-TAN-do la MU-si-ka a-KI",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "I’m looking to make new friends.",
+      "spanish": "Estoy buscando hacer nuevos amigos.",
+      "transliteration": "es-TOY bus-CAN-do a-SER nue-vos a-MI-gos",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Have you tried the local specialties yet?",
+      "spanish": "¿Ya probaste los platos típicos de aquí?",
+      "transliteration": "ya pro-BAS-te los PLA-tos TI-pi-cos de a-KI",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "What’s the quickest lunch today?",
+      "spanish": "¿Qué almuerzo es el más rápido hoy?",
+      "transliteration": "KEH al-MWER-so ehl mahs RAH-pi-do HOY",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Can I see today’s specials?",
+      "spanish": "¿Me puede mostrar los especiales de hoy?",
+      "transliteration": "meh pweh-de mos-TRAHR los es-PEH-sya-les de HOY",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "I’ll take the vegetarian option.",
+      "spanish": "Quisiera la opción vegetariana.",
+      "transliteration": "ki-SYE-rah lah op-SYON veh-hey-tah-ree-AH-nah",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Do you have a meatless sandwich?",
+      "spanish": "¿Tienen sándwich sin carne?",
+      "transliteration": "TEE-nen SAN-dwich sin KAR-ne",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Can I get it without mushrooms?",
+      "spanish": "¿Me lo puede preparar sin champiñones?",
+      "transliteration": "meh lo pweh-de pre-pah-RAHR sin cham-PIÑOH-nes",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Is there garlic in the sauce?",
+      "spanish": "¿Lleva ajo la salsa?",
+      "transliteration": "LYE-va AH-ho lah SAL-sa",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "How long will my order take?",
+      "spanish": "¿Cuánto tarda mi pedido?",
+      "transliteration": "KWAN-to TAR-dah mi PEH-di-do",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "I need to report damaged luggage",
+      "spanish": "Quiero reportar mi equipaje dañado.",
+      "transliteration": "KIE-ro re-poRRAR mi e-QUI-pah-he da-ÑAH-do",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Can you check my passport validity?",
+      "spanish": "¿Puede revisar la validez de mi pasaporte?",
+      "transliteration": "pue-de re-VI-sar la ba-LI-dez de mi pa-saPOR-te",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "My flight is boarding from a different gate",
+      "spanish": "Mi vuelo va a salir por otra puerta.",
+      "transliteration": "mi BUE-lo ba a sa-LIR por O-tra PUER-ta",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "I missed the last boarding announcement",
+      "spanish": "Me perdí el último aviso de embarque.",
+      "transliteration": "me PER-di el UHL-ti-mo a-VI-so de em-bar-ke",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Where can I find a charging station?",
+      "spanish": "¿Dónde puedo cargar el teléfono?",
+      "transliteration": "don-de pue-do KAR-gar el te-le-FO-no",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "I need a wheelchair to my gate",
+      "spanish": "Necesito una silla de ruedas hasta la puerta.",
+      "transliteration": "NE-se-si-to oo-na SEE-ya de RUE-das has-ta la PUER-ta",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Is there a restroom near this terminal?",
+      "spanish": "¿Hay baños cerca de esta terminal?",
+      "transliteration": "AY BAH-nyos SER-ka de ES-ta ter-MI-nal",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Hope is my plan B and C.",
+      "spanish": "La esperanza es mi plan B y C.",
+      "transliteration": "la ES-per-an-za es mi plan B y C",
+      "category": "Hope",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "I text one brave sentence.",
+      "spanish": "Le mando un mensaje con una frase valiente.",
+      "transliteration": "le MAN-do un men-sa-je con u-na FRÁ-se VA-lien-te",
+      "category": "Hope",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Hope, come here, I need you.",
+      "spanish": "Esperanza, ven aquí, te necesito.",
+      "transliteration": "es-perAN-sa, ven A-qui, te ne-ce-si-to",
+      "category": "Hope",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "I let hope steer, not fear.",
+      "spanish": "Dejo que la esperanza guíe, no el miedo.",
+      "transliteration": "de-JO que la es-perAN-sa guí-e, no el MIE-do",
+      "category": "Hope",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Hope shows up before results do.",
+      "spanish": "La esperanza aparece antes que los resultados.",
+      "transliteration": "la es-perAN-za a-pa-re-ce an-tes que los re-SUL-ta-dos",
+      "category": "Hope",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Even my tired brain can hope.",
+      "spanish": "Hasta mi mente cansada puede tener esperanza.",
+      "transliteration": "has-ta mi MEN-te can-SA-da pue-de te-NER es-perAN-za",
+      "category": "Hope",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "I talk to myself with hope.",
+      "spanish": "Le hablo a mi corazón con esperanza.",
+      "transliteration": "le a-blo a mi co-ra-ZÓN con es-perAN-za",
+      "category": "Hope",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Win quietly, keep improving daily.",
+      "spanish": "Gana en silencio, mejora cada día.",
+      "transliteration": "GAnA en siLENCIO, MEJORA caDA DÍA.",
+      "category": "Success",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Do the boring part first, now.",
+      "spanish": "Haz la parte aburrida primero, ahora.",
+      "transliteration": "HAZ la PARte ABUrrida PRIMERO, AhoRA.",
+      "category": "Success",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Ask, then act, even imperfectly.",
+      "spanish": "Pregunta primero, luego actúa, aunque no sea perfecto.",
+      "transliteration": "PREGUNTA PRIMERO, LUEGO ACTÚA, aunQUE no sea PERFECTO.",
+      "category": "Success",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Turn doubt into one concrete step.",
+      "spanish": "Convierte la duda en un paso concreto.",
+      "transliteration": "CONvierte la DUda en un PASO CONcreTO.",
+      "category": "Success",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Choose progress, even when you’re tired.",
+      "spanish": "Elige avanzar, aunque estés cansado.",
+      "transliteration": "ELIge aVANzar, aunQUE esTÉS caNSADO.",
+      "category": "Success",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Say thank you, then get back to work.",
+      "spanish": "Di gracias, y vuelve al trabajo.",
+      "transliteration": "DI graCIAS, y vuelVE al TRAbaJO.",
+      "category": "Success",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Be brave enough to restart today.",
+      "spanish": "Ten el valor de empezar de nuevo hoy.",
+      "transliteration": "TEN el VAloR de emPEZar de nueVO OY.",
+      "category": "Success",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Can I get a double shot?",
+      "spanish": "¿Me pones un doble shot, por favor?",
+      "transliteration": "me pon-es un DO-ble shot por fa-VOR",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "I want it less bitter.",
+      "spanish": "Quisiera el café menos amargo, por favor.",
+      "transliteration": "kis-IE-ra el KA-fe me-nos amAR-go por fa-VOR",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "What kind of bread is that?",
+      "spanish": "¿Qué tipo de pan es este?",
+      "transliteration": "ke TÍ-po de pan es ES-te",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Does this loaf have seeds?",
+      "spanish": "¿Este pan lleva semillas?",
+      "transliteration": "es-te pan lle-va SE-mi-llas",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Can I try a small bite?",
+      "spanish": "¿Puedo probar un pedacito, por favor?",
+      "transliteration": "pue-do pro-bar un pe-da-CI-to por fa-VOR",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Is the bread freshly baked today?",
+      "spanish": "¿El pan se hornea hoy mismo?",
+      "transliteration": "el pan se OR-nea oY mis-mo",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Do you have spelt bread?",
+      "spanish": "¿Tienen pan de espelta?",
+      "transliteration": "tie-nen pan de ES- pel-ta",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "I agree, and I'm relieved.",
+      "spanish": "Estoy de acuerdo, y me alivia mucho.",
+      "transliteration": "eh-STOY de ah-KUER-do, ee me ah-LI-via MU-cho",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Good call, that makes sense.",
+      "spanish": "Buena elección, tiene sentido.",
+      "transliteration": "BWE-na eh-lee-SION, tie-ne SEN-ti-do",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "I think you're right about that.",
+      "spanish": "Creo que tienes razón con eso.",
+      "transliteration": "KREO keh TYEN-es RA-zon kohn E-so",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "I'm on the same page as you.",
+      "spanish": "Estamos en la misma sintonía.",
+      "transliteration": "eh-STAH-mos en la MIZ-ma sin-to-NE-a",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "I don't agree, but let's talk.",
+      "spanish": "No estoy de acuerdo, pero hablemos.",
+      "transliteration": "no es-TOY de ah-KUER-do, pe-ro ah-BLE-mos",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "I'm not convinced by that plan.",
+      "spanish": "No me convence ese plan.",
+      "transliteration": "no me kon-VEN-se EH-se plan",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "That sounds too risky to me.",
+      "spanish": "A mí me suena demasiado arriesgado.",
+      "transliteration": "ah MEE me SWEE-na deh-ma-sia-do ah-RYE-sga-do",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-17T20:38:27.505394"
     }
   ],
-  "last_updated": "2026-12-16T23:07:55.053438"
+  "last_updated": "2026-12-17T20:38:27.505394"
 }

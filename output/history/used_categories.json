@@ -1191,7 +1191,39 @@
     {
       "category": "Public Transportation",
       "date": "2026-12-16"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Hope",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-17"
     }
   ],
-  "last_updated": "2026-12-16T23:07:55.077178"
+  "last_updated": "2026-12-17T20:38:27.536546"
 }
