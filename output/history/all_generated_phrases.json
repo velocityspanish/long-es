@@ -34303,7 +34303,399 @@
       "transliteration": "La en-tre-ga tie-ne car-GOS a-di-CIO-na-les?",
       "category": "Shopping & Prices",
       "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I feel tense, but I can soften.",
+      "spanish": "Siento tensión, pero puedo aflojar un poco.",
+      "transliteration": "Siento TEN-si-on, pero PUe-do a-flo-jar un PO-co.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I’m having mixed feelings right now.",
+      "spanish": "Tengo sentimientos encontrados ahora.",
+      "transliteration": "Ten-go sen-TI-mien-tos en-con-tra-dos A-ho-ra.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I’m smiling, even if I’m sad.",
+      "spanish": "Sonrío, aunque me sienta triste.",
+      "transliteration": "Son-RÍ-o, aun-que me sIen-ta TRIS-te.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "My heart is racing, I’ll breathe.",
+      "spanish": "El corazón me late rápido, respiro.",
+      "transliteration": "El co-ra-ZÓN me la-te RÁ-pi-do, res-pi-ro.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I’m angry, and I won’t explode.",
+      "spanish": "Estoy enojado, y no voy a explotar.",
+      "transliteration": "Es-TOY en-o-HA-do, y no voy a ex-PLO-tar.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I feel safe enough to be honest.",
+      "spanish": "Me siento lo bastante seguro para ser honesto.",
+      "transliteration": "Me sien-to lo bas-TAN-te se-GU-ro pa-ra ser o-NES-to.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I’m touched, it feels like care.",
+      "spanish": "Me conmovió, se siente como cuidado.",
+      "transliteration": "Me con-mó-viÓ, se sien-te co-mo cui-DA-do.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I’m making this decision for meaning.",
+      "spanish": "Estoy tomando esta decisión con sentido.",
+      "transliteration": "EsTOY toMANdo esTA deCI-sión con SEN-tido.",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I want results, not just motion.",
+      "spanish": "Quiero resultados, no solo movimiento.",
+      "transliteration": "KIE-ro re-SUL-ta-dos, no so-lo mo-VI-mien-to.",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I’m doing this to move forward.",
+      "spanish": "Lo hago para avanzar de verdad.",
+      "transliteration": "lo a-go pa-ra a-VAN-zar de VER-dad.",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Let’s choose what serves the team.",
+      "spanish": "Elijamos lo que le sirve al equipo.",
+      "transliteration": "e-LI-ja-mos lo que le SIR-ve al E-qui-po.",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "My aim is steady progress today.",
+      "spanish": "Mi meta es un avance constante hoy.",
+      "transliteration": "mi ME-ta es un a-VAN-ce cons-TAN-te HOY.",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I’m setting boundaries to keep momentum.",
+      "spanish": "Pongo límites para mantener el ritmo.",
+      "transliteration": "PUEN-go LI-mi-tes pa-ra man-te-ner el RIT-mo.",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I’m investing time where it pays back.",
+      "spanish": "Invierto mi tiempo donde se nota.",
+      "transliteration": "in-VI-er-to mi TI-em-po DON-de se NO-ta.",
+      "category": "Purpose",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Happy birthday, where's the cake?",
+      "spanish": "¡Feliz cumpleaños, dónde está la tarta?",
+      "transliteration": "FELIZ cumpleaños, DÓNde está la TARTA?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Should we do a surprise toast?",
+      "spanish": "¿Hacemos un brindis sorpresa, qué dices?",
+      "transliteration": "¿HACEMOS un BRINDIS SORpresa, qué DICES?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I saved you a seat by the door",
+      "spanish": "Te guardé un asiento cerca de la salida",
+      "transliteration": "te GUARdé un ASIENto CERca de la SAliDA",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Someone smells like smoke, are we safe?",
+      "spanish": "Oye, huele a humo, ¿todo está bien?",
+      "transliteration": "Oye, huele a HUMO, ¿todo esTÁ BIEN?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Want to try my homemade sangria?",
+      "spanish": "¿Quieres probar mi sangría casera?",
+      "transliteration": "¿QUIeRes proBAR mi SANgría caSERA?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Turn it down, my ears are ringing",
+      "spanish": "Bájale un poco, me están zumbando los oídos",
+      "transliteration": "BAjale un POco, me esTÁN ZUmbando los OÍdos",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I brought ice, we’re ready to chill",
+      "spanish": "Traje hielo, ya estamos listos para enfriar",
+      "transliteration": "TRAJe hielo, ya esTÁmos LIStos paRA enFRIAR",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "No way, tell me everything",
+      "spanish": "No mames, cuéntame todo",
+      "transliteration": "No maMES, cuenTaME toDO",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "For sure, I’m on it",
+      "spanish": "Va, ya lo agarro",
+      "transliteration": "Va, ya lo aGARro",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "That’s hilarious, for real",
+      "spanish": "Está buenísimo, en serio",
+      "transliteration": "EsTÁ bUEniSImo, en SEriO",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Stop, don’t make that face",
+      "spanish": "No te emociones, mira",
+      "transliteration": "No te eMOcIOnes, miRA",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I’m dead, I can’t",
+      "spanish": "Me muero de risa",
+      "transliteration": "Me MUEro de RIsa",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "That guy’s shady, I swear",
+      "spanish": "Ese vato anda raro",
+      "transliteration": "ESe VAto anDa RAro",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Honestly, you’re right",
+      "spanish": "Tienes razón, neta",
+      "transliteration": "tieNES raZÓN, NEta",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "We start the day with pan dulce.",
+      "spanish": "Empezamos el día con pan dulce.",
+      "transliteration": "Empezamos el día con pan DUL-ce.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I love learning folk songs by heart.",
+      "spanish": "Me encanta aprender canciones populares de memoria.",
+      "transliteration": "Me enCAN-ta APren-der CAN-cio-nes poPU-la-res de meMO-ri-a.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "We make marigold garlands for visitors.",
+      "spanish": "Hacemos guirnaldas de cempasúchil para recibir visitas.",
+      "transliteration": "Ha-Ce-mos GUI-rnal-das de cem-pa-SU-chil pa-ra re-ci-BIR VIS-i-tas.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "At night, we tell ghost stories.",
+      "spanish": "Por la noche, contamos historias de miedo.",
+      "transliteration": "Por la NO-che, CON-ta-mos IS-to-ri-as de MIE-do.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "We set up an altar with photos.",
+      "spanish": "Montamos un altar con fotos y velas.",
+      "transliteration": "Mon-ta-MOS un AL-tar con FÓ-tos i VE-las.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I bring fresh bread to the potluck.",
+      "spanish": "Llevo pan recién hecho a la convivencia.",
+      "transliteration": "LLE-vo pan re-CI-en he-CHO a la con-vi-VEN-cia.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "We trade small gifts, just because.",
+      "spanish": "Intercambiamos regalitos, sin una razón especial.",
+      "transliteration": "In-ter-CAM-bia-mos re-ga-LI-tos, sin u-na ra-zón es-PE-cial.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I keep my word, even quietly.",
+      "spanish": "Cumplo mi palabra, incluso en silencio.",
+      "transliteration": "KUM-pl o mi PAL-a-bra, in-kli-so en SI-len-sio.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Today, I do it imperfectly.",
+      "spanish": "Hoy lo hago, aunque sea imperfecto.",
+      "transliteration": "HOY lo A-go, aun-KE sea im-per-FEC-to.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I pause, then I choose wisely.",
+      "spanish": "Hago una pausa y luego elijo con calma.",
+      "transliteration": "A-go-na PAU-sa y LUE-go e-LI-jo con CAL-ma.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I delete one distraction right now.",
+      "spanish": "Elimino una distracción ahora mismo.",
+      "transliteration": "e-li-MI-no u-na dis-trac-SION a-RA-ho-ra MIS-mo.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I ask, What can I control?",
+      "spanish": "Me pregunto: qué puedo controlar.",
+      "transliteration": "me pre-GUN-to: kE PU-e-do kon-tro-LAR.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I start with one small yes.",
+      "spanish": "Empiezo con un pequeño sí.",
+      "transliteration": "em-PIE-zo kon un pe-KE-ño SI.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I write it down, then breathe.",
+      "spanish": "Lo anoto, y respiro, despacio.",
+      "transliteration": "lo a-NO-to, y re-spi-ro, des-pa-CIO.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Is there a quiet room available?",
+      "spanish": "¿Hay alguna habitación tranquila disponible?",
+      "transliteration": "Ai A lgun a habitA sion tRAnquila disponiBle",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Do you have rooms with a view?",
+      "spanish": "¿Tienen habitaciones con vistas?",
+      "transliteration": "TiEnen a bitA siones kon Bistas",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Can I switch rooms today?",
+      "spanish": "¿Puedo cambiar de habitación hoy?",
+      "transliteration": "PuEdo kambiar de a bitA sion oi",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Do you offer breakfast to-go?",
+      "spanish": "¿Ofrecen desayuno para llevar?",
+      "transliteration": "O fre sen des a yu no pa ra lle Var",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Is there an iron and ironing board?",
+      "spanish": "¿Hay una plancha y una tabla de planchar?",
+      "transliteration": "Ai a una pLAn cha i una tA bla de pLan char",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "What’s the room policy on noise?",
+      "spanish": "¿Cuál es la política sobre el ruido?",
+      "transliteration": "KuAl es la po li ti ka so bre el RUi do",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Is the minibar included in the price?",
+      "spanish": "¿El minibar está incluido en el precio?",
+      "transliteration": "El mi ni bar Est a in k lu i do en el pre syo",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I can handle this moment, now.",
+      "spanish": "Puedo con este momento, ahora.",
+      "transliteration": "PUE-do kon ES-te MO-men-to, A-ho-ra.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I move forward, even if alone.",
+      "spanish": "Sigo adelante, aunque esté solo.",
+      "transliteration": "SI-go a-DE-lan-te, aUN-que ES-té SO-lo.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I don’t panic, I breathe and choose.",
+      "spanish": "No me asusto, respiro y elijo.",
+      "transliteration": "no me a-SUS-to, re-SPI-ro y e-LI-jo.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "My boundaries protect my future self.",
+      "spanish": "Mis límites protegen a mi yo futuro.",
+      "transliteration": "mis LI-mi-tes PRO-te-gen a mi YO FU-tu-ro.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I do it afraid, not after.",
+      "spanish": "Lo hago con miedo, no después.",
+      "transliteration": "lo A-go kon MIE-do, no DES-pues.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I stay kind, even when I'm tough.",
+      "spanish": "Soy amable, aunque sea firme.",
+      "transliteration": "soy a-MA-ble, aUN-que se-a FIR-me.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "I let doubt watch, not steer.",
+      "spanish": "Dejo que la duda mire, no mande.",
+      "transliteration": "DE-jo que la DU-da MI-re, no MAN-de.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T22:52:03.517117"
     }
   ],
-  "last_updated": "2026-12-18T22:27:39.295330"
+  "last_updated": "2026-12-18T22:52:03.517117"
 }
