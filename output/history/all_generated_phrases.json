@@ -33519,7 +33519,399 @@
       "transliteration": "ah MEE me SWEE-na deh-ma-sia-do ah-RYE-sga-do",
       "category": "Agreeing & Disagreeing",
       "generated_at": "2026-12-17T20:38:27.505394"
+    },
+    {
+      "english": "Speak up, even with shaky voice",
+      "spanish": "Habla claro, incluso con la voz temblorosa",
+      "transliteration": "a-BLA cla-ro, in-clu-so con la VOZ tem-blo-ro-SA",
+      "category": "Courage",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Let it be imperfect, then go",
+      "spanish": "Permite que sea imperfecto, y sigue adelante",
+      "transliteration": "per-MI-te que sea im-per-FEC-to, y SI-gue a-DEL-an-te",
+      "category": "Courage",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Stay kind, but don't over-explain",
+      "spanish": "Sé amable, pero no des demasiadas explicaciones",
+      "transliteration": "se A-MA-ble, pe-ro no des de-ma-SIA-das ex-pLI-ca-CIO-nes",
+      "category": "Courage",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Send the message, even if late",
+      "spanish": "Envía el mensaje, aunque sea tarde",
+      "transliteration": "en-VÍ-a el MEN-sa-je, AU-nque sea TAR-de",
+      "category": "Courage",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Choose your discomfort, not their drama",
+      "spanish": "Elige tu incomodidad, no su drama",
+      "transliteration": "E-li-ge tu in-co-moDI-dad, no su DRÁ-ma",
+      "category": "Courage",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Ask for help before you crash",
+      "spanish": "Pide ayuda antes de llegar al límite",
+      "transliteration": "PI-de A-YU-da an-tes de lle-GAR al LÍ-mi-te",
+      "category": "Courage",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "You can pause, then answer honestly",
+      "spanish": "Puedes hacer una pausa, y responder con honestidad",
+      "transliteration": "pue-des a-CER u-na PAU-sa, y res-PON-der con oN-est-i-DA-dad",
+      "category": "Courage",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "You make hard days feel survivable.",
+      "spanish": "Haces que los días difíciles se sientan llevaderos.",
+      "transliteration": "You make HARD days feel sur-VIV-a-ble.",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I’m so glad you’re my friend.",
+      "spanish": "Me alegra muchísimo tenerte como amigo.",
+      "transliteration": "Im so glad YOU-re my FRIEND.",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Thanks for listening without fixing.",
+      "spanish": "Gracias por escuchar, sin intentar arreglar nada.",
+      "transliteration": "Thanks for LIS-sen-ing with-OUT fix-ing.",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "We can laugh and let it go.",
+      "spanish": "Podemos reírnos y soltarlo todo.",
+      "transliteration": "We can LAUGH and let it GO.",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "You celebrate my progress, not just results.",
+      "spanish": "Celebras mi progreso, no solo los resultados.",
+      "transliteration": "You cel e BRATE my PRO-gress, not just re-SULTS.",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Call me, I’ll show up.",
+      "spanish": "Llámame, y apareceré contigo.",
+      "transliteration": "Call me, Ill SHOW up.",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Your honesty helps me grow.",
+      "spanish": "Tu honestidad me ayuda a crecer.",
+      "transliteration": "Your HON-est-y helps me GROW.",
+      "category": "Friendship",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Can you share the doc link?",
+      "spanish": "¿Puedes compartirme el enlace del documento?",
+      "transliteration": "PUEDES compartirme el enlace del documento?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I need this report by noon.",
+      "spanish": "Necesito este informe antes de las doce.",
+      "transliteration": "NECESITO este informe ANTES de las DOCE.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Who owns the customer relationship?",
+      "spanish": "¿Quién se encarga de la relación con el cliente?",
+      "transliteration": "QUIÉN se ENCARGA de la relación con el CLIENTE?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Let’s do a quick status sync.",
+      "spanish": "Hagamos una breve puesta al día, por favor.",
+      "transliteration": "HAGAMOS una BREVE puesta al DÍA, por FAVor.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Can you confirm the meeting location?",
+      "spanish": "¿Puedes confirmar la ubicación de la reunión?",
+      "transliteration": "PUEDES confirmar la UBICACIÓN de la REUNIÓN?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I’m swamped, can we reprioritize?",
+      "spanish": "Estoy saturado, ¿podemos cambiar prioridades?",
+      "transliteration": "ES TOY saturado, PUEDENOS cambiar prioridades?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Please send the updated spreadsheet.",
+      "spanish": "Envíame la hoja de cálculo actualizada, por favor.",
+      "transliteration": "ENVÍAME la hoja de CÁLCULO ACTUALIZADA, por FAVor.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Feel your back supported right now",
+      "spanish": "Siente tu espalda bien apoyada ahora",
+      "transliteration": "SIEN-te tu ES-pal-da bien a-PO-ya-da a-ho-ra",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Unclutter your mind, one minute",
+      "spanish": "Aclare tu mente, solo un minuto",
+      "transliteration": "a-CLa-re tu MEN-te, so-lo un MI-nu-to",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Notice your tongue resting naturally",
+      "spanish": "Nota tu lengua descansando de forma natural",
+      "transliteration": "NO-ta tu LEN-gua des-can-SAN-do de FOR-ma na-tu-RAL",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Relax your eyes, no effort",
+      "spanish": "Relaja tus ojos, sin esfuerzo",
+      "transliteration": "re-LA-xa tus O-jos, sin eS-FUER-zo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Feel one shoulder, then both",
+      "spanish": "Siente un hombro, luego los dos",
+      "transliteration": "SIEN-te un OM-bro, LUE-go los DOS",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Soften your focus, keep breathing",
+      "spanish": "Afloja la atención, y sigue respirando",
+      "transliteration": "a-FLO-ha la a-ten-CION, y SI-gue res-pi-RAN-do",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Name the weather on your skin",
+      "spanish": "Nombra el clima en tu piel",
+      "transliteration": "NOM-bra el CLi-ma en tu PIEL",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Start with easy cardio, warm up",
+      "spanish": "Empieza con cardio suave, calienta",
+      "transliteration": "Empieza con CARDio SUaVE, caLIENta",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Focus on form, not ego",
+      "spanish": "Enfócate en la técnica, no en el ego",
+      "transliteration": "ENfóca-te en la TECni-ca, no en el EGO",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Slow down your reps, feel it",
+      "spanish": "Baja el ritmo, siente el movimiento",
+      "transliteration": "BAja el RI-tmo, SIen-te el moVIMien-to",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Engage your glutes, squeeze at top",
+      "spanish": "Aprieta los glúteos, aprieta arriba",
+      "transliteration": "Apre-TA los GLÚte-os, aPREta aRIba",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Let your breathing guide your effort",
+      "spanish": "Deja que tu respiración marque el esfuerzo",
+      "transliteration": "De-ja que tu res-pi-ra-CIÓN mar-que el es-FUERzo",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Short walk after meals helps",
+      "spanish": "Una caminata corta después de comer ayuda",
+      "transliteration": "U-na ca-mi-na-TA cor-ta des-pués de co-MER aYU-da",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Switch sides, keep it balanced",
+      "spanish": "Cambia de lado, mantén el equilibrio",
+      "transliteration": "CAM-bia de LA-do, manTÉN el eQUIliBRIO",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I make my bed, right away.",
+      "spanish": "Hago la cama, de inmediato.",
+      "transliteration": "Ago la kama, de in-ME-dea-to.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I wash my face, then smile.",
+      "spanish": "Me lavo la cara, y sonrío.",
+      "transliteration": "Me la-vo la KA-ra, y SOR-río.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I grab a banana for later.",
+      "spanish": "Agarro un plátano para después.",
+      "transliteration": "A-gro un pla-TÁ-no pa-ra des-PUÉS.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I start the shower at 37C.",
+      "spanish": "Pongo la ducha a treinta y siete grados.",
+      "transliteration": "Pon-go la DUE-cha a trein-ta y SIe-te GRA-dos.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I brew tea while I check news.",
+      "spanish": "Preparo el té mientras reviso las noticias.",
+      "transliteration": "Pre-pa-ro el TE mien-tras re-VI-so las no-TI-sias.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I open my window for fresh air.",
+      "spanish": "Abro la ventana para que corra aire.",
+      "transliteration": "A-bro la ven-TA-na pa-ra que KO-rra AI-re.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I take my vitamins with water.",
+      "spanish": "Tomo mis vitaminas con agua.",
+      "transliteration": "To-mo mis vi-ta-MI-nas con A-gua.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Tell me what you’re feeling, please.",
+      "spanish": "Dime qué estás sintiendo, por favor.",
+      "transliteration": "Dime ke ESTÁS sintiendo, por FAVor.",
+      "category": "Love",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I want your hugs, not distance.",
+      "spanish": "Quiero tus abrazos, no distancia.",
+      "transliteration": "KIERo tus abraZOS, no DIS-tan-sia.",
+      "category": "Love",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Your voice calms my nerves fast.",
+      "spanish": "Tu voz me calma las preocupaciones.",
+      "transliteration": "Tu vos me kalma las preokuPA-siones.",
+      "category": "Love",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Let’s celebrate small wins together.",
+      "spanish": "Celebremos juntos las pequeñas victorias.",
+      "transliteration": "sele-bre-mos HUNtos las peKEñas vikTORias.",
+      "category": "Love",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I notice you, even in silence.",
+      "spanish": "Te noto, incluso cuando estamos en silencio.",
+      "transliteration": "Te NOto, in-klu-so kANdo esTAMOS en siLEN-sio.",
+      "category": "Love",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I’m yours, in body and mind.",
+      "spanish": "Soy tuyo, en cuerpo y en mente.",
+      "transliteration": "Soy TU-yo, en KUERpo y en MENTE.",
+      "category": "Love",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Trust grows when we listen fully.",
+      "spanish": "La confianza crece cuando escuchamos de verdad.",
+      "transliteration": "la konFJANsa KREse Kuan-do esKUCHa-mos de VER-dad.",
+      "category": "Love",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Please forgive my bad timing, ok?",
+      "spanish": "Perdón por mi mal momento, ¿vale?",
+      "transliteration": "PerDON por mi mal MOmen-to, ¿VAle?",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Forgive me, I misread everything.",
+      "spanish": "Perdóname, lo interpreté todo mal.",
+      "transliteration": "perDO-na-me, lo in-ter-pre-tÉ TO-do mal",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I’m sorry, I got defensive.",
+      "spanish": "Perdón, me puse a la defensiva.",
+      "transliteration": "perDÓN, me pu-se a la de-fen-si-va",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I should have asked first. Sorry.",
+      "spanish": "Debí haber preguntado antes. Perdón.",
+      "transliteration": "de-BÍ a-ver pre-gun-ta-do AN-tes. perDÓN",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I’m listening, I won’t argue this.",
+      "spanish": "Te escucho, no voy a discutir esto.",
+      "transliteration": "te es-cuCHO, no VOY a dis-cu-TIR ES-to",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "Let me make it right today.",
+      "spanish": "Déjame arreglarlo hoy.",
+      "transliteration": "Dé-ja-me a-rre-glar-lo HOY",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I’m sorry, I crossed your boundary.",
+      "spanish": "Perdón, crucé tu límite.",
+      "transliteration": "perDÓN, cru-CÉ tu LÍmi-te",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T20:36:38.309998"
     }
   ],
-  "last_updated": "2026-12-17T20:38:27.505394"
+  "last_updated": "2026-12-18T20:36:38.309998"
 }
