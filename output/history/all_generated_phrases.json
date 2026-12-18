@@ -33911,7 +33911,399 @@
       "transliteration": "perDÓN, cru-CÉ tu LÍmi-te",
       "category": "Forgiveness",
       "generated_at": "2026-12-18T20:36:38.309998"
+    },
+    {
+      "english": "I love your style, tell me more.",
+      "spanish": "Me encanta tu estilo, cuéntame más.",
+      "transliteration": "Me ENCANta tu EStiLo, CUENtaME más.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "We should trade playlists, right?",
+      "spanish": "Deberíamos intercambiar playlists, ¿no?",
+      "transliteration": "DeBeRÍaMOS inTERcamBIAR PLAYlists, no.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Can I steal you for a drink?",
+      "spanish": "¿Puedo robarte un trago esta noche?",
+      "transliteration": "PUEdo roBARte un TRaGO esTA noCHE.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "You’re charming, I can’t look away.",
+      "spanish": "Eres encantador, no puedo apartarte la mirada.",
+      "transliteration": "Eres enCANtaDOR, no PUeDO aPARTarTE la miRaDA.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "What’s your ideal first date vibe?",
+      "spanish": "¿Cómo sería tu primera cita ideal, en plan vibe?",
+      "transliteration": "CoMO seRÍa tu PRIMera ciTA iDEal, en plan vaib.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Your eyes are honestly mesmerizing.",
+      "spanish": "Tus ojos son, de verdad, hipnotizantes.",
+      "transliteration": "Tus Ojos son, de verDAD, hiPnoTIzanTes.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Let’s meet somewhere with live music.",
+      "spanish": "Podemos vernos en algún lugar con música en vivo.",
+      "transliteration": "PoDEmos verNOS en alGÚn luGAR con MÚsiCA en VIvo.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I’ll wait, and I won’t react yet.",
+      "spanish": "Esperaré, y no voy a reaccionar todavía.",
+      "transliteration": "Es-pera-ré, y no voy a re-Ac-cio-nar to-da-ví-a.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Breathe first, then choose your words.",
+      "spanish": "Respira primero, y luego elige tus palabras.",
+      "transliteration": "Res-pi-ra pri-me-ro, y lue-go eLI-ge tus pa-la-bras.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Give it a moment, I’m working on it.",
+      "spanish": "Dame un momento, estoy en ello.",
+      "transliteration": "Da-me un mo-MEN-to, es-toy en e-LLO.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Let’s slow the pace for a second.",
+      "spanish": "Bajemos un poco el ritmo, solo un momento.",
+      "transliteration": "Ba-je-mos un PO-co el RIT-mo, so-lo un mo-MEN-to.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "No rush, I’m here with you.",
+      "spanish": "Sin prisa, estoy aquí contigo.",
+      "transliteration": "Sin PRi-sa, es-toy A-quí con-TI-go.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I can pause, even if it’s awkward.",
+      "spanish": "Puedo hacer una pausa, aunque sea incómodo.",
+      "transliteration": "Pue-do ha-CER u-na PAU-sa, aun-que sea in-CÓ-mo-do.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Wait, I want to understand you fully.",
+      "spanish": "Espera, quiero entenderte bien.",
+      "transliteration": "Es-pe-ra, quie-ro en-TEN-der-te BIEN.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I’m grateful you noticed my silence",
+      "spanish": "Gracias por notar mi silencio",
+      "transliteration": "GRACias por noTAR mi SIlenCIO",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Thank you for your thoughtful follow-up",
+      "spanish": "Gracias por tu seguimiento tan atento",
+      "transliteration": "GRACias por tu seGUImienTO tan aTENto",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "You made me feel seen, truly",
+      "spanish": "Me hiciste sentir visto, de verdad",
+      "transliteration": "me iCISte senTIR VISto, de verDAD",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I appreciate the honesty, even gently",
+      "spanish": "Te agradezco la honestidad, aunque sea con cariño",
+      "transliteration": "te aGRAdezco la oNESTI dad, aunQUE sea con caRIno",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Thank you for the check, not the lecture",
+      "spanish": "Gracias por preguntar, no por regañarme",
+      "transliteration": "GRACias por preGUNtar, no por reGAñarme",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I needed that boost tonight, seriously",
+      "spanish": "Me hacía falta ese empujoncito esta noche",
+      "transliteration": "me HaCiA falTA eSE EMpujonCIto esTA noCHE",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Your support kept me steady",
+      "spanish": "Tu apoyo me mantuvo firme",
+      "transliteration": "tu aPÓyo me manTUvo FIRme",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Motivation, show up after I start.",
+      "spanish": "Motivación, llega después de empezar.",
+      "transliteration": "motiVACION, liega DESpues de EMpezar",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Just open your mouth, not perfection.",
+      "spanish": "Abre la boca, no la perfección.",
+      "transliteration": "aBRE la BOca, no la perFeCION",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Today counts, even if you pause.",
+      "spanish": "Hoy cuenta, aunque hagas una pausa.",
+      "transliteration": "HOY CUENta, aunQUE hagas una PAUsa",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Do it scared, then breathe through.",
+      "spanish": "Hazlo con miedo, y respira.",
+      "transliteration": "aZLO con MIEdo, y resPIra",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Say it kindly to yourself, first.",
+      "spanish": "Dímelo con cariño, primero.",
+      "transliteration": "diMElo con caRIño, PRImero",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "One question, one answer, keep moving.",
+      "spanish": "Una pregunta, una respuesta, sigue.",
+      "transliteration": "U na preGUNta, u na resPUEsta, SIgue",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Choose the easier sentence and go.",
+      "spanish": "Elige la frase más fácil y ve.",
+      "transliteration": "eLIge la FRAse mas FAcil y VE",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I speak in my own favor.",
+      "spanish": "Hablo a mi favor.",
+      "transliteration": "HAB-lo a mi FA-vor.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I choose the next right thing.",
+      "spanish": "Elijo la próxima cosa correcta.",
+      "transliteration": "E-li-jo la PROK-si-ma co-sa COR-rek-ta.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I notice good, even briefly.",
+      "spanish": "Notó lo bueno, aunque sea por un momento.",
+      "transliteration": "NO-to lo BU-e-no, aun-QUE sea por un MO-men-to.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I let tension drain out slowly.",
+      "spanish": "Dejo que la tensión se vaya, poco a poco.",
+      "transliteration": "DE-jo ke la TEN-sión se va-ya, PO-ko a PO-ko.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I keep my promises to myself.",
+      "spanish": "Cumplo mis promesas conmigo.",
+      "transliteration": "KUM-plo mis pro-me-sas kon-mi-go.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I treat today like practice.",
+      "spanish": "Trato el día de hoy como práctica.",
+      "transliteration": "TRAT-o el DI-a de HOY ko-mo PRAK-ti-ka.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "My doubts can ride in the back seat.",
+      "spanish": "Mis dudas pueden ir atrás.",
+      "transliteration": "Mis DU-das pue-den ir A-tras.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Trust small wins, repeat them daily.",
+      "spanish": "Confía en las pequeñas victorias, repítelas a diario.",
+      "transliteration": "ConfIA en las pEqUeñas vICTorias, repÍtELas a DIaRIO.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Gratitude turns problems into temporary guests.",
+      "spanish": "La gratitud convierte los problemas en visitas temporales.",
+      "transliteration": "La graTiTUD conVIerTe los proBLEmas en VISitas temPORAles.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Let your calendar honor your priorities.",
+      "spanish": "Deja que tu calendario respete tus prioridades.",
+      "transliteration": "DeJA que tu caLENdaRIO resPEte tus prIOriDaDES.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Don’t chase certainty, practice discernment.",
+      "spanish": "No persigas la certeza, practica el discernimiento.",
+      "transliteration": "No perSIGas la CERteza, PRAcTIca el disERnIMienTO.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "You grow by finishing what you start.",
+      "spanish": "Creces al terminar lo que empiezas.",
+      "transliteration": "CreCES al TERmiNar lo que emPIeZas.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Ask, then listen for the answer.",
+      "spanish": "Pregunta, y escucha la respuesta que llega.",
+      "transliteration": "PreGUNta, y esCUcha la resPUEsta que LLEga.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Your boundaries can be kind.",
+      "spanish": "Tus límites pueden ser amables.",
+      "transliteration": "Tus LÍmiTes pueDEN ser aMAbles.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I keep going after setbacks.",
+      "spanish": "Sigo adelante después de los tropiezos.",
+      "transliteration": "SIGO aDELANTE desPUÉS de los TROPIESos.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Pause, breathe, then continue.",
+      "spanish": "Hago una pausa, respiro y sigo.",
+      "transliteration": "HAgo uNA pauSA, resPIRO y SIgo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Consistency beats intensity for me.",
+      "spanish": "La constancia me gana a la intensidad.",
+      "transliteration": "LA CONStanCIA me gaNA a la inTENsiDAD.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Small progress, big patience.",
+      "spanish": "Progreso pequeño, paciencia grande.",
+      "transliteration": "PROgreSO PEqueÑO, PAcienCIA granDE.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I stay in it, step by step.",
+      "spanish": "Me quedo en ello, paso a paso.",
+      "transliteration": "me KEDO en eLLO, PAso a PAso.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I don’t quit when it gets hard.",
+      "spanish": "No abandono cuando se pone difícil.",
+      "transliteration": "no aBANdoNO cuANdo se poNE DIfícil.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "I turn doubt into quiet effort.",
+      "spanish": "Convierto la duda en esfuerzo tranquilo.",
+      "transliteration": "CONVIERto la DUda en ESfuerzo TRANQUIlo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Are there any student perks today?",
+      "spanish": "¿Hay algún beneficio para estudiantes hoy?",
+      "transliteration": "Hay al-GUN be-ne-FI-cio pa-ra ES-tu-diAN-tes HOY?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Do you have a cheaper option?",
+      "spanish": "¿Tienen una opción más económica?",
+      "transliteration": "TIe-nen u-na OP-cion mas e-co-NOM-i-ca?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "How fast can I get it delivered?",
+      "spanish": "¿Para cuándo llega el envío?",
+      "transliteration": "Pa-ra CUAN-do lle-ga el en-vI-o?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Can I see the total before paying?",
+      "spanish": "¿Me puede mostrar el total antes de pagar?",
+      "transliteration": "Me pue-de MOStar el TO-tal AN-tes de pa-gar?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Do you have price reductions this week?",
+      "spanish": "¿Tienen rebajas esta semana?",
+      "transliteration": "Tie-nen re-Ba-jas eS-ta seMA-na?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Can I exchange it for another item?",
+      "spanish": "¿Puedo cambiarlo por otro producto?",
+      "transliteration": "Pue-do cam-BIAR-lo por O-tro pro-DUC-to?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T22:27:39.295330"
+    },
+    {
+      "english": "Are there extra charges for delivery?",
+      "spanish": "¿La entrega tiene cargos adicionales?",
+      "transliteration": "La en-tre-ga tie-ne car-GOS a-di-CIO-na-les?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T22:27:39.295330"
     }
   ],
-  "last_updated": "2026-12-18T20:36:38.309998"
+  "last_updated": "2026-12-18T22:27:39.295330"
 }
