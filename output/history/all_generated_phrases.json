@@ -34695,7 +34695,399 @@
       "transliteration": "DE-jo que la DU-da MI-re, no MAN-de.",
       "category": "Strength",
       "generated_at": "2026-12-18T22:52:03.517117"
+    },
+    {
+      "english": "Is it muggy today, like yesterday?",
+      "spanish": "Hace un poco de calor húmedo, ¿verdad?",
+      "transliteration": "Ase un POCO de CALOR HUMedo, ver-DAD?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I think the wind picked up.",
+      "spanish": "Creo que el viento subió.",
+      "transliteration": "CREO que el VIENTO suBIÓ.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Do you feel that chill in the air?",
+      "spanish": "¿Sientes ese frío en el aire?",
+      "transliteration": "¿SIENtes eSE FRÍo en el AIre?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "The clouds look like they’ll break soon.",
+      "spanish": "Las nubes parecen que van a romper pronto.",
+      "transliteration": "las NUBES pare-CEN que van a ROMper PRONto.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Sunset still late tonight, right?",
+      "spanish": "El atardecer se retrasa un poco, ¿no?",
+      "transliteration": "el aTar-de-cer se reTRAsa un POCO, ¿NO?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "My street smells like fresh earth.",
+      "spanish": "Mi calle huele a tierra mojada.",
+      "transliteration": "mi CAlle OLe a TIerra MO-ja-da.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Is it raining lightly where you are?",
+      "spanish": "¿Está lloviendo suave por allá?",
+      "transliteration": "¿esTÁ llo-vien-do SUa-ve por aLLÁ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Today, let my heart lead",
+      "spanish": "Hoy, deja que mi corazón lidere",
+      "transliteration": "HOY, de ja que mi co ra zón li de re",
+      "category": "Inspiration",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I sound braver when I breathe",
+      "spanish": "Sueno más valiente cuando respiro",
+      "transliteration": "SU e no más va lien te cuan do RES pi ro",
+      "category": "Inspiration",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I choose progress over perfection today",
+      "spanish": "Elijo avanzar, no perfeccionarme hoy",
+      "transliteration": "e LI jo a van zar, no per fec cio nar me HOY",
+      "category": "Inspiration",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "New words come with every try",
+      "spanish": "Las palabras nuevas llegan con cada intento",
+      "transliteration": "las PA la bras NUE vas lle gan con ca da IN ten to",
+      "category": "Inspiration",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I learn from real conversations",
+      "spanish": "Aprendo de conversaciones reales",
+      "transliteration": "a PREN do de con ver SA cio nes RE a les",
+      "category": "Inspiration",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Music helps me find my rhythm",
+      "spanish": "La música me ayuda a encontrar mi ritmo",
+      "transliteration": "la MÚ si ca me a YU da a en con trar mi RIT mo",
+      "category": "Inspiration",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I practice, then I let it go",
+      "spanish": "Practico, y después lo suelto",
+      "transliteration": "prac ti co, y des PUES lo SUEL to",
+      "category": "Inspiration",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Which stop is next?",
+      "spanish": "¿Cuál es la siguiente parada?",
+      "transliteration": "KUAL es la SIG-yen-te PA-ra-da?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Is this bus going downtown?",
+      "spanish": "¿Este bus va hacia el centro?",
+      "transliteration": "ES-te bus va ha-CIA el SEN-tro?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Where can I store luggage?",
+      "spanish": "¿Dónde puedo dejar el equipaje?",
+      "transliteration": "DON-de PUED-o de-JAR el e-QUI-pa-he?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Does this line run on weekends?",
+      "spanish": "¿Esta línea funciona los fines de semana?",
+      "transliteration": "ES-ta LI-nee-yah FUN-syo-na los FI-nes de se-MA-na?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Can I pay for two people?",
+      "spanish": "¿Puedo pagar por dos personas?",
+      "transliteration": "PUED-o pa-GAR por DOS per-so-nas?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Do you have weekly passes?",
+      "spanish": "¿Hay abonos semanales?",
+      "transliteration": "AI ab-O-nos se-ma-NA-les?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "What time does it last?",
+      "spanish": "¿A qué hora termina el servicio?",
+      "transliteration": "a KE O-ra TER-mi-na el ser-VI-sio?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I pause, then unclench my jaw.",
+      "spanish": "Hago una pausa, y deshago la tensión de la mandíbula.",
+      "transliteration": "AGO una PAUSA, y DEshago la TENsion de la MANdiBULa.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "My day breathes, not rushes.",
+      "spanish": "Mi día respira, no corre.",
+      "transliteration": "Mi DÍA resPIra, no coRRE.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I trade noise for quiet balance.",
+      "spanish": "Cambio el ruido por un poco de calma equilibrada.",
+      "transliteration": "CAMbio el RUido por un POco de CALma eQUIliBRaDA.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I drink water before I decide.",
+      "spanish": "Tomo agua antes de decidir.",
+      "transliteration": "TOmo A.gua ANtes de deCI.dir.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I balance talking and truly listening.",
+      "spanish": "Equilibro hablar con escuchar de verdad.",
+      "transliteration": "eQUIliBRO haBLAR con esCUchar de VERdad.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "One task moves, one task waits.",
+      "spanish": "Una cosa avanza, otra espera.",
+      "transliteration": "U.na coSA aVANza, OTRA esPERa.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I soften my tone, then speak.",
+      "spanish": "Suavizo mi tono, y hablo con calma.",
+      "transliteration": "sUAviZO mi TOno, y HaBlo con CALma.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "You checked on me, really kind.",
+      "spanish": "Me preguntaste por mí, qué amable.",
+      "transliteration": "me PRE-gun-taste por MI, qué a-MA-ble",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I felt cared for, thank you.",
+      "spanish": "Me sentí acompañado, gracias de verdad.",
+      "transliteration": "me sen-tí a-com-pa-ÑA-do, gra-cias de ver-DAD",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "You made it easier to breathe today.",
+      "spanish": "Me ayudaste a respirar más tranquilo hoy.",
+      "transliteration": "me a-yu-daste a res-pi-RAR más tran-QUI-lo HOY",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Thanks for being there when it mattered.",
+      "spanish": "Gracias por estar ahí cuando importaba.",
+      "transliteration": "GRA-cias por ES-tar a-hí cuan-do i-mpor-ta-BA",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "You gave me respect, and I noticed.",
+      "spanish": "Me diste respeto, y se notó.",
+      "transliteration": "me DIS-te res-PE-to, y se no-TÓ",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I’ll pay it forward, because of you.",
+      "spanish": "Lo voy a devolver, gracias a ti.",
+      "transliteration": "lo voy a de-vol-ver, gra-cias a TI",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "You handled my situation with care.",
+      "spanish": "Llevaste mi situación con mucho cuidado.",
+      "transliteration": "lle-vaS-te mi si-tua-CIÓN con MU-cho cui-DA-do",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I invite calm into my day",
+      "spanish": "Invito la calma a mi día",
+      "transliteration": "in-VI-to la CAL-ma a mi DÍ-a",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "My mind can take a kinder pace",
+      "spanish": "Mi mente puede ir a un ritmo más amable",
+      "transliteration": "mi MEN-te pue-de IR a un RIT-mo MÁS aMA-ble",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I feel safe enough right now",
+      "spanish": "Me siento lo bastante seguro ahora",
+      "transliteration": "me SIEN-to lo BAS-tan-te se-GU-ro A-ho-ra",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I rest my attention on what is",
+      "spanish": "Descanso mi atención en lo que es",
+      "transliteration": "des-KAN-so mi aTEN-ción en lo que es",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I loosen the grip on control",
+      "spanish": "Suelto el control, un poco cada vez",
+      "transliteration": "SUEl-to el con-TROL, un PO-co ca-da VEZ",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I soften the urge to react",
+      "spanish": "Suavizo el impulso de reaccionar",
+      "transliteration": "sua-VI-so el IM-pul-so de re-ac-cio-NAR",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I choose curiosity over criticism",
+      "spanish": "Elijo la curiosidad en lugar de criticar",
+      "transliteration": "e-LI-jo la cu- ri-o-si-DAD eN LU-gar de cri-ti-CAR",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Let’s compare options and decide soon.",
+      "spanish": "Vamos a comparar opciones y decidir pronto.",
+      "transliteration": "BAmos a comPARar OPcioNES y deCIdir PRONto.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I found a good deal, want it?",
+      "spanish": "Encontré una buena oferta, ¿la aprovechamos?",
+      "transliteration": "enCONtré uNA bueNA OferTA, la aPROveCHaMos?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "How about a late lunch instead?",
+      "spanish": "¿Qué te parece un almuerzo más tarde?",
+      "transliteration": "ke te paREce un alMUerzo mas TARde?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Can we plan around the weather?",
+      "spanish": "¿Podemos planear según el clima?",
+      "transliteration": "poDEmos plaNEar seGUN el CLIMA?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I’ll book it if you’re free.",
+      "spanish": "Yo lo reservo si tú tienes tiempo.",
+      "transliteration": "yo lo reSERvo si tu tieNES tiemPO.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Do we need tickets in advance?",
+      "spanish": "¿Hay que comprar las entradas con anticipación?",
+      "transliteration": "ay ke comPRAR las ENtraDAS con anTICiPAción?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Let’s make it a quick detour.",
+      "spanish": "Hagamos una parada corta, solo una desviación.",
+      "transliteration": "haGAMos uNA paRAda CORta, SOlo uNA desviaCION.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Can you tell me the wait time?",
+      "spanish": "Me puede decir cuánto falta para atenderme?",
+      "transliteration": "Me pueDE deCir CuanTO falTA pa ra aTENderme?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Do I need fasting for this test?",
+      "spanish": "Para este análisis, tengo que ir en ayunas?",
+      "transliteration": "Pa ra es te aNÁli sis, TENgo que ir en AYuNas?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I lost my medication, what now?",
+      "spanish": "Perdí mi medicamento, qué hago ahora?",
+      "transliteration": "PERdí mi meDIKamen to, qué haGO aHOra?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Is there a cheaper brand option?",
+      "spanish": "Hay una marca más económica para esto?",
+      "transliteration": "AY una MARca más eCÓni ca pa ra es to?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Do you have it in smaller doses?",
+      "spanish": "Lo tienen en dosis más pequeñas?",
+      "transliteration": "Lo tieNEN en DOsis más peQUEñas?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "Do you accept international prescriptions?",
+      "spanish": "Aceptan recetas internacionales?",
+      "transliteration": "AEPtan reCETas in ternaCIOna les?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T19:52:59.780193"
+    },
+    {
+      "english": "I need a flu shot appointment",
+      "spanish": "Quisiera una cita para la vacuna contra la gripe",
+      "transliteration": "QuIse ra u na CIta pa ra la VAku na con tra la gri pe",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-19T19:52:59.780193"
     }
   ],
-  "last_updated": "2026-12-18T22:52:03.517117"
+  "last_updated": "2026-12-19T19:52:59.780193"
 }
